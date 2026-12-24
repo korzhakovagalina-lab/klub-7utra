@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <link rel="icon" href="data:,">
-<title>Когда хочется жить и творить | Женский клуб здоровья «7 утра»</title>
-<meta name="description" content="Женский клуб здоровья Марии Владимировны К. 15 минут в день для себя: дома, с телефона, в любой час. Начинаем 2 января, 2 990 ₽ в месяц.">
-<link rel="preload" as="image" href="f/hero_m.412933.webp" media="(max-width:899px)" fetchpriority="high"><link rel="preload" as="image" href="f/hero_d.2f1ca0.webp" media="(min-width:900px)" fetchpriority="high"><link rel="preload" as="font" type="font/woff2" href="f/tenor.24afc9.woff2" crossorigin><link rel="preload" as="font" type="font/woff2" href="f/golos.b1f9b9.woff2" crossorigin>
+<title>Утро, когда хочется жить и творить | Женский клуб здоровья «7 утра»</title>
+<meta name="description" content="Женский клуб здоровья Марии Владимировны К. 15 минут в день для себя: дома, с телефона. Начинаем 2 января, 2 990 ₽ в месяц.">
+<link rel="preload" as="image" href="f/hero_m.1a911a.webp" media="(max-width:899px)" fetchpriority="high"><link rel="preload" as="image" href="f/hero_d.f29d4a.webp" media="(min-width:900px)" fetchpriority="high"><link rel="preload" as="font" type="font/woff2" href="f/tenor.24afc9.woff2" crossorigin><link rel="preload" as="font" type="font/woff2" href="f/golos.b1f9b9.woff2" crossorigin>
 <style>
 @font-face{font-family:"Tenor U7";src:url(f/tenor.24afc9.woff2) format("woff2");font-display:swap}
 @font-face{font-family:"Golos U7";src:url(f/golos.b1f9b9.woff2) format("woff2");font-weight:400 700;font-display:swap}
@@ -47,6 +47,9 @@ color:var(--ten);background:var(--krem);font:400 18px/1.55 "Golos U7",system-ui,
 .u7 .perv .foto img{height:clamp(290px,86vw,440px);object-fit:cover;object-position:50% 0}
 .u7 .perv .niz{position:relative;z-index:2;padding-bottom:20px}
 .u7 .perv .kn{width:100%}
+.u7 .tri{display:grid;grid-template-columns:repeat(3,auto);gap:6px;margin-bottom:14px}
+.u7 .tri li{padding:10px 5px;border-radius:14px;background:var(--bel);text-align:center;font-size:min(3.8vw,15px);line-height:1.25}
+.u7 .tri b{display:block;font:400 min(4.7vw,20px)/1.25 "Tenor U7","Tenor Zapas",serif}
 .u7 .fakt{margin-top:14px;font-size:17px;line-height:1.45}
 .u7 .fakt b{font-weight:600}
 .u7 .zh{background:radial-gradient(80% 38% at 0 56%,var(--siy),transparent),linear-gradient(var(--len),var(--krem))}
@@ -63,21 +66,32 @@ color:var(--ten);background:var(--krem);font:400 18px/1.55 "Golos U7",system-ui,
 .u7 .vid.st button::before{inset:14px 12px 14px 18px;border-width:10px 0 10px 17px;border-color:transparent transparent transparent #FBF7F0}
 .u7 .zh .vid{height:min(128vw,560px)}
 .u7 .zh .vid button{right:32px;bottom:88px}
-.u7 .zhm .ryadok{display:flex;gap:14px;margin:26px -22px 0;padding:0 22px 8px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 22px;scrollbar-width:none}
-.u7 .zhm figure{flex:0 0 72%;scroll-snap-align:start}
+.u7 :is(.zhm,.kus,.vstr) .ryadok{display:flex;gap:14px;margin:26px -22px 0;padding:0 22px 8px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 22px;scrollbar-width:none}
+.u7 :is(.zhm,.kus,.vstr) figure{flex:0 0 72%;scroll-snap-align:start}
 .u7 .zhm .vid{border-radius:26px;aspect-ratio:3/4}
-.u7 .zhm figcaption{margin-top:12px;font-weight:600}
+.u7 :is(.zhm,.kus,.vstr) figcaption{margin-top:12px;font-weight:600}
+.u7 .kus .vid{border-radius:26px;aspect-ratio:1}
+.u7 .kus figcaption span{display:block;font-size:16px;line-height:1.3;color:var(--zol)}
+.u7 .vstr{background:linear-gradient(var(--len),var(--krem))}
+.u7 :is(.vstr .ram,.vstr .vid){border-radius:26px;overflow:hidden;aspect-ratio:3/4}
+.u7 .vstr .ram img{height:100%;object-fit:cover}
 .u7 .nr{white-space:nowrap}
-.u7 .prosto .vid{margin-top:26px;border-radius:26px;aspect-ratio:1}
 .u7 .okno{width:min(420px,calc(100vw - 32px));max-height:none;padding:0;border:0;border-radius:26px;overflow:hidden;background:#18362C}
 .u7 .okno::backdrop{background:rgba(24,54,44,.72)}
 .u7 .okno video{display:block;width:100%;max-height:calc(100vh - 130px);max-height:calc(100svh - 130px);background:#18362C}
 .u7 .okno button{width:100%;min-height:54px;border:0;background:#18362C;color:#FBF7F0;font:600 17px "Golos U7",system-ui,sans-serif;cursor:pointer}
-.u7 .otl{background:var(--len)}
-.u7 .otl h2{font-size:min(6.6vw,36px)}
-.u7 .otl ul{margin-top:26px;display:grid;gap:22px}
-.u7 .otl li{padding-top:18px;border-top:1px solid #D9A66C}
-.u7 .otl li p{margin-top:6px}
+.u7 .poch{background:radial-gradient(80% 34% at 100% 56%,var(--siy),transparent),var(--krem)}
+.u7 .poch .foto{margin:0 -22px 18px;-webkit-mask:linear-gradient(transparent,#000 12%,#000 80%,transparent);mask:linear-gradient(transparent,#000 12%,#000 80%,transparent)}
+.u7 .poch .foto img{height:min(108vw,460px);object-fit:cover;object-position:50% 20%}
+.u7 .poch p+p{margin-top:14px}
+.u7 .otl{background:var(--krem)}
+.u7 .srav{margin-top:26px;border:1.5px solid #D9A65C;border-radius:26px;overflow:hidden;background:var(--bel)}
+.u7 .srav>div{padding:24px 22px}
+.u7 .srav .kl{background:linear-gradient(120deg,#FBEBCB,#EFCB90)}
+.u7 .srav h3{font:400 26px/1.2 "Tenor U7","Tenor Zapas",serif}
+.u7 .srav ul{margin-top:12px}
+.u7 .srav li{padding:12px 0;border-top:1px solid rgba(138,97,41,.35)}
+.u7 .srav+.lid{margin-top:20px}
 .u7 .hoch p{margin-top:14px}
 .u7 .vyb{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
 .u7 .vyb button,.u7 .bot button{min-height:48px;padding:10px 18px;border:1.5px solid #CDBFA6;border-radius:14px;background:var(--bel);color:var(--ten);font:500 17px/1.25 "Golos U7",system-ui,sans-serif;cursor:pointer;transition:background .2s,border-color .2s}
@@ -136,7 +150,7 @@ color:var(--ten);background:var(--krem);font:400 18px/1.55 "Golos U7",system-ui,
 .u7 .ryad .foto{margin:24px -22px 0;-webkit-mask:linear-gradient(transparent,#000 14%,#000 84%,transparent);mask:linear-gradient(transparent,#000 14%,#000 84%,transparent)}
 .u7 .ryad dl{margin-top:20px;display:grid;gap:18px}
 .u7 .ryad dt{font:600 20px/1.3 "Golos U7",system-ui,sans-serif}
-.u7 .mv{background:radial-gradient(80% 32% at 10% 40%,var(--siy),transparent),linear-gradient(var(--len),var(--krem) 40%)}
+.u7 .mv{background:radial-gradient(80% 32% at 10% 44%,var(--siy),transparent),var(--krem)}
 .u7 .mv .foto{margin:0 -22px;-webkit-mask:linear-gradient(transparent,#000 12%,#000 76%,transparent);mask:linear-gradient(transparent,#000 12%,#000 76%,transparent)}
 .u7 .mv .foto img{height:min(118vw,500px);object-fit:cover;object-position:50% 12%}
 .u7 .mv p{margin-top:12px}
@@ -153,16 +167,21 @@ color:var(--ten);background:var(--krem);font:400 18px/1.55 "Golos U7",system-ui,
 .u7 .tar legend{padding:0;font-size:17px;margin-bottom:12px}
 .u7 .tar label{display:grid;grid-template-columns:24px 1fr auto;gap:2px 14px;align-items:center;padding:16px;margin-top:10px;border:1.5px solid var(--lin);border-radius:20px;background:var(--bel);cursor:pointer;transition:border-color .2s,box-shadow .2s}
 .u7 .tar label:hover{border-color:var(--med)}
-.u7 .tar .gl{background:linear-gradient(100deg,#F6E3BF,#EDC98F);border-color:#E3BA7C}
+.u7 .tar .gl{padding-block:24px;background:linear-gradient(120deg,#FBEBCB,#EFCB90);border:2px solid #D9A65C;box-shadow:0 12px 28px -8px rgba(138,97,41,.35)}
+.u7 .tar i{display:inline-block;margin-bottom:8px;padding:5px 14px;border-radius:99px;background:var(--ten);color:var(--krem);font:600 14px/1.35 "Golos U7",system-ui,sans-serif}
+.u7 .tar .gl .c b{font-size:min(7.2vw,30px)}
 .u7 .tar label:has(:checked){border-color:var(--ten);box-shadow:0 0 0 1px var(--ten)}
 .u7 .tar label:has(:focus-visible){outline:3px solid #B0762A;outline-offset:3px}
 .u7 .tar input{appearance:none;-webkit-appearance:none;width:24px;height:24px;margin:0;border:1.5px solid #8F8767;border-radius:50%;background:var(--bel);outline:0;cursor:pointer}
 .u7 .tar input:checked{border:7px solid var(--ten)}
-.u7 .tar b{display:block;font:400 24px/1.2 "Tenor U7","Tenor Zapas",serif}
+.u7 .tar b{display:block;font:400 min(6.2vw,24px)/1.2 "Tenor U7","Tenor Zapas",serif}
 .u7 .tar small{display:block;font-size:15px;line-height:1.4}
 .u7 .tar .c{text-align:right;white-space:nowrap}
-.u7 .tar s{color:#6B6A58}
-.u7 .tar .gl s,.u7 .tar .gl small{color:var(--ten)}
+.u7 .tar s{position:relative;color:#6B6251;text-decoration:none;white-space:nowrap}
+.u7 .tar s::after{content:"";position:absolute;left:-4px;right:-4px;top:52%;height:2px;border-radius:2px;background:#C2512F;transform:rotate(-7deg)}
+.u7 .tar .gl s{color:#5A4B30}
+.u7 .tar .gl small{color:var(--ten)}
+.u7 .zap .vkl{margin-top:16px}
 .u7 .sum{margin:-4px 0 20px;padding:12px 16px;border-radius:14px;background:var(--len)}
 .u7 .zap .usl{margin-top:16px}
 .u7 .forma{margin-top:28px;padding:24px 18px;border-radius:26px;background:#fff;box-shadow:0 24px 60px -30px rgba(27,53,44,.45)}
@@ -186,6 +205,7 @@ color:var(--ten);background:var(--krem);font:400 18px/1.55 "Golos U7",system-ui,
 .u7 .pol span{font-size:15px;line-height:1.3}
 .u7 .pol b{display:block;font-size:18px;font-weight:600}
 .u7 .pol .kn{min-height:50px;padding:10px 22px;font-size:17px;white-space:nowrap}
+@media(max-width:359px){.u7 .tar label{grid-template-columns:22px 1fr auto;gap:2px 8px;padding-inline:10px}.u7 .tar small{font-size:14px}}
 @media(min-width:900px){
 .u7{font-size:19px}
 .u7 section{padding:104px 0}
@@ -209,10 +229,16 @@ color:var(--ten);background:var(--krem);font:400 18px/1.55 "Golos U7",system-ui,
 .u7 .dva{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
 .u7 .zh .foto{margin:0;order:-1;-webkit-mask:linear-gradient(90deg,transparent,#000 22%,#000 78%,transparent),linear-gradient(transparent,#000 16%,#000 78%,transparent);-webkit-mask-composite:source-in;mask:linear-gradient(90deg,transparent,#000 22%,#000 78%,transparent),linear-gradient(transparent,#000 16%,#000 78%,transparent);mask-composite:intersect}
 .u7 .zh .vid{height:660px;max-width:480px;width:100%;justify-self:center}
-.u7 .zhm .ryadok{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin:44px 0 0;padding:0}
-.u7 .otl h2{font-size:clamp(40px,3.5vw,50px)}
-.u7 .otl ul{grid-template-columns:repeat(4,1fr);gap:32px;margin-top:44px}
+.u7 :is(.zhm,.kus,.vstr) .ryadok{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin:44px 0 0;padding:0}
+.u7 .vstr .ryadok{grid-template-columns:repeat(4,1fr);gap:20px}
+.u7 .srav{display:grid;grid-template-columns:1fr 1fr;margin-top:44px}
+.u7 .srav>div{padding:38px 40px}
+.u7 .srav h3{font-size:32px}
+.u7 .poch .foto{margin:0;-webkit-mask:linear-gradient(transparent,#000 12%,#000 82%,transparent),linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent);-webkit-mask-composite:source-in;mask:linear-gradient(transparent,#000 12%,#000 82%,transparent),linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent);mask-composite:intersect}
+.u7 .poch .foto img{height:600px}
+.u7 .tri{max-width:440px}
 .u7 .tar b{font-size:27px}
+.u7 .tar .gl .c b{font-size:34px}
 .u7 .vyb{margin-top:0}
 .u7 .hoch .dva{align-items:start}
 .u7 .znaem ul{grid-template-columns:repeat(3,1fr);gap:40px;margin-top:44px}
@@ -252,12 +278,12 @@ color:var(--ten);background:var(--krem);font:400 18px/1.55 "Golos U7",system-ui,
 <main>
 <section class="perv">
 <div class="w">
-<div class="tx"><p class="r">Женский клуб здоровья Марии Владимировны&nbsp;К.</p>
-<h1>Когда хочется жить и&nbsp;творить</h1>
-<p class="lid">15&nbsp;минут в&nbsp;день для себя. Дома, с&nbsp;телефона, в&nbsp;любой час.</p></div>
-<div class="foto"><picture><source media="(min-width:900px)" srcset="f/hero_d.2f1ca0.webp"><img src="f/hero_m.412933.webp" alt="Мария Владимировна танцует в саду у изгороди" width="780" height="912" fetchpriority="high"></picture></div>
-<div class="niz"><a class="kn" href="#vhod">Хочу в&nbsp;клуб</a>
-<p class="fakt"><b>Начинаем 2&nbsp;января.</b> 2&nbsp;990&nbsp;₽ в&nbsp;месяц<span data-do="2026-12-25T14:00:00+03:00"><br>Открытие клуба с&nbsp;Марией Владимировной 25&nbsp;декабря в&nbsp;12:00 по&nbsp;Москве</span></p></div>
+<div class="tx"><p class="r">Женский клуб здоровья «7&nbsp;утра»</p>
+<h1>Утро, когда хочется жить и&nbsp;творить</h1>
+<p class="lid">15&nbsp;минут в&nbsp;день для себя вместе с&nbsp;врачом-остеопатом Марией Владимировной. Дома,&nbsp;с&nbsp;телефона.</p></div>
+<div class="foto"><picture><source media="(min-width:900px)" srcset="f/hero_d.f29d4a.webp"><img src="f/hero_m.1a911a.webp" alt="Мария Владимировна раскинула руки у цветущей сирени" width="780" height="688" fetchpriority="high"></picture></div>
+<div class="niz"><ul class="tri"><li><b>17</b>видеопрактик</li><li><b>Бот</b>напомнит</li><li><b>Наставницы</b>ответят</li></ul><a class="kn" href="#vhod">Хочу такое утро</a>
+<p class="fakt"><b>Начинаем 2&nbsp;января.</b> 2&nbsp;990&nbsp;₽ в&nbsp;месяц, а&nbsp;при оплате за&nbsp;полгода выходит 2&nbsp;093&nbsp;₽<span data-do="2026-12-25T14:00:00+03:00"><br>Открытие клуба с&nbsp;Марией Владимировной 25&nbsp;декабря в&nbsp;12:00 по&nbsp;Москве</span></p></div>
 </div></section>
 
 <section class="zh"><div class="w dva"><div><p class="r">С чего всё начинается</p><h2>7&nbsp;утра – это про жажду жизни</h2>
@@ -265,15 +291,15 @@ color:var(--ten);background:var(--krem);font:400 18px/1.55 "Golos U7",system-ui,
 <p>Побыли с&nbsp;собой и&nbsp;вышли к&nbsp;своим с&nbsp;энергией. Вставать в&nbsp;семь необязательно: ваше утро начинается, когда вы проснулись.</p>
 <blockquote>Природа никогда не&nbsp;спешит. Она живёт по&nbsp;своим законам. Медленно, спокойно, глубоко.<cite>Мария Владимировна, Кенозерье, июнь 2026</cite></blockquote>
 <button class="kn" type="button" id="u7sl">Послушать, 14&nbsp;секунд</button></div>
-<div class="foto vid"><video muted loop playsinline preload="none" poster="f/golos.680bff.webp" data-src="f/golos.3e22fc.mp4" aria-label="Мария Владимировна у деревянного дома, улыбается"></video><button type="button" aria-label="Остановить видео"></button></div></div>
+<div class="foto vid"><video muted loop playsinline preload="none" poster="f/golos.680bff.webp" data-src="f/golos.910dbd.mp4" aria-label="Мария Владимировна у деревянного дома, улыбается"></video><button type="button" aria-label="Остановить видео"></button></div></div>
 <dialog class="okno" id="u7okno" aria-label="Видео Марии Владимировны"><video controls playsinline preload="none" poster="f/golos_zvuk.b9953d.webp" src="f/golos_zvuk.918bd7.mp4"></video><button type="button">Закрыть</button></dialog></section>
 
 <section class="zhm" style="padding-top:0"><div class="w"><p class="r">Минуты для себя</p><h2>Корзина трав, охапка роз, босиком по&nbsp;траве</h2>
 <p class="lid">Так живёт Мария Владимировна. А&nbsp;какие минуты будут у&nbsp;вас?</p>
 <div class="ryadok" tabindex="0" role="region" aria-label="Видео, листайте вбок">
 <figure><div class="vid"><video muted loop playsinline preload="none" poster="f/travy.0053f0.webp" data-src="f/travy.3a0ec4.mp4" aria-label="Мария Владимировна в поле с корзиной трав"></video><button type="button" aria-label="Остановить видео"></button></div><figcaption>Собрать травы</figcaption></figure>
-<figure><div class="vid"><video muted loop playsinline preload="none" poster="f/rozy.77a9df.webp" data-src="f/rozy.a9273f.mp4" aria-label="Мария Владимировна с розами смотрит в небо"></video><button type="button" aria-label="Остановить видео"></button></div><figcaption>Посмотреть в&nbsp;небо</figcaption></figure>
-<figure><div class="vid"><video muted loop playsinline preload="none" poster="f/trava.e61ec0.webp" data-src="f/trava.dd88e0.mp4" aria-label="Босые ноги идут по траве"></video><button type="button" aria-label="Остановить видео"></button></div><figcaption>Пройтись босиком</figcaption></figure></div></div></section>
+<figure><div class="vid"><video muted loop playsinline preload="none" poster="f/rozy.77a9df.webp" data-src="f/rozy.9af519.mp4" aria-label="Мария Владимировна с розами смотрит в небо"></video><button type="button" aria-label="Остановить видео"></button></div><figcaption>Посмотреть в&nbsp;небо</figcaption></figure>
+<figure><div class="vid"><video muted loop playsinline preload="none" poster="f/trava.e61ec0.webp" data-src="f/trava.125808.mp4" aria-label="Босые ноги идут по траве"></video><button type="button" aria-label="Остановить видео"></button></div><figcaption>Пройтись босиком</figcaption></figure></div></div></section>
 
 <section class="hoch"><div class="w dva"><div><h2>Чего хочется вам?</h2>
 <p>С&nbsp;этого вопроса и&nbsp;начинается жажда жизни. Выберите одно, и&nbsp;мы подскажем первую практику.</p></div>
@@ -288,11 +314,17 @@ color:var(--ten);background:var(--krem);font:400 18px/1.55 "Golos U7",system-ui,
 <li><b>39%</b><div><h3>Спросить и&nbsp;получить ответ</h3>Два раза в&nbsp;неделю отвечают наставницы.</div></li></ul>
 <p class="melk">Анкета школы, 1&nbsp;305&nbsp;женщин, 2026&nbsp;год</p></div></section>
 
+<section class="poch"><div class="w dva"><figure class="foto"><img src="f/pochemu.1a24ef.webp" alt="Мария Владимировна смеётся и протягивает руку" width="800" height="876" loading="lazy"></figure>
+<div><p class="r">Мария Владимировна</p><h2>Почему я&nbsp;создала этот клуб</h2>
+<p class="lid">Клуба для каждой у&nbsp;нас не&nbsp;было.</p>
+<p>У&nbsp;выпускниц больших программ он есть. А&nbsp;вам, если большая программа пока впереди, мне хотелось дать своё место на&nbsp;каждый день.</p>
+<p>У&nbsp;каждой свой ритм, своя семья, свои планы. А&nbsp;забота о&nbsp;себе нужна уже сегодня. Поэтому я&nbsp;приняла решение создать клуб «7&nbsp;утра». Сюда можно прийти без подготовки.</p></div></div></section>
+
 <section class="den" id="den"><div class="w"><p class="r">15&nbsp;минут в&nbsp;день</p><h2>Один день в&nbsp;клубе</h2>
 <div class="setka">
-<div class="chast"><div class="foto"><img src="f/utro.238804.webp" alt="Мария Владимировна раскинула руки у цветущей сирени" width="720" height="689" loading="lazy"></div><h3>Утро</h3><p>Проснуться и&nbsp;включиться</p>
+<div class="chast"><div class="foto"><img src="f/utro.5bfc6e.webp" alt="Мария Владимировна стоит у изгороди на рассвете, руки раскрыты" width="720" height="756" loading="lazy"></div><h3>Утро</h3><p>Проснуться и&nbsp;включиться</p>
 <details><summary>4&nbsp;практики</summary><ul class="spis"><li>Потягивание в&nbsp;постели и&nbsp;растирание ушных раковин</li><li>Мой позвоночник – упругий ствол, пока чистите зубы</li><li>Стопы и&nbsp;правильный шаг</li><li>Сухожильный шлем</li></ul></details></div>
-<div class="chast"><div class="foto"><img src="f/den.9f46d8.webp" alt="Мария Владимировна смеётся и протягивает руку" width="640" height="756" loading="lazy"></div><h3>День</h3><p>Взбодриться и&nbsp;расправить плечи</p>
+<div class="chast"><div class="foto"><img src="f/den.d23d38.webp" alt="Мария Владимировна танцует в саду" width="640" height="749" loading="lazy"></div><h3>День</h3><p>Взбодриться и&nbsp;расправить плечи</p>
 <details><summary>7&nbsp;практик</summary><ul class="spis"><li>Дыхательная волна</li><li>Поклоны перед едой</li><li>Освобождение шеи</li><li>Марш на&nbsp;месте</li><li>Простукивание тела палкой</li><li>Нейролимфатические точки</li><li>Упражнения с&nbsp;фитнес-резинкой</li></ul></details></div>
 <div class="chast"><div class="foto"><img src="f/vecher.cdf49f.webp" alt="Мария Владимировна закрыла глаза, ветер в волосах" width="640" height="757" loading="lazy"></div><h3>Вечер</h3><p>Расслабиться и&nbsp;спокойно уснуть</p>
 <details><summary>3&nbsp;практики</summary><ul class="spis"><li>Приветствие с&nbsp;собой и&nbsp;близкими</li><li>Массаж живота</li><li>Ритуал для сна</li></ul></details></div></div>
@@ -300,11 +332,17 @@ color:var(--ten);background:var(--krem);font:400 18px/1.55 "Golos U7",system-ui,
 <div class="vse"><details><summary>Всё, что есть в&nbsp;клубе</summary><ul class="spis"><li>17&nbsp;видеопрактик: утро, день, вечер, одна пятиминутная и&nbsp;две с&nbsp;замерами для первого и&nbsp;28-го дня</li><li>11&nbsp;тем: энергия и&nbsp;бодрость; спокойствие и&nbsp;крепкий сон; пять уровней здоровья; живот и&nbsp;пищеварение; спина, шея, поясница; суставы и&nbsp;лёгкий шаг; тазовое дно; лёгкий цикл; лицо и&nbsp;молодость; забота и&nbsp;самомассаж; мягкий возраст 45+</li><li>Бот и&nbsp;чат в&nbsp;Telegram или MAX</li><li>Ответы наставниц два раза в&nbsp;неделю</li><li>Эфир Марии Владимировны раз в&nbsp;месяц</li><li>Каждый месяц новая тема, её выбирают участницы. Всё, что открылось раньше, остаётся с&nbsp;вами, пока идёт подписка</li><li>Со&nbsp;второго месяца ещё два курса по&nbsp;9&nbsp;практик: про женскую чувственность и&nbsp;для рабочего стола</li></ul></details></div></div></div>
 </div></section>
 
+<section class="kus"><div class="w"><p class="r">Заглянуть внутрь</p><h2>Включили и&nbsp;повторяете</h2>
+<p class="lid">Мария Владимировна показывает медленно, а&nbsp;вы делаете вместе с&nbsp;ней.</p>
+<div class="ryadok" tabindex="0" role="region" aria-label="Практики клуба, листайте вбок">
+<figure><div class="vid"><video muted loop playsinline preload="none" poster="f/praktika.05c4c8.webp" data-src="f/praktika.19264b.mp4" aria-label="Мария Владимировна показывает практику «Потягивание»"></video><button type="button" aria-label="Остановить видео"></button></div><figcaption><span>Утро</span>Потягивание</figcaption></figure>
+<figure><div class="vid"><video muted loop playsinline preload="none" poster="f/marsh.b3ea45.webp" data-src="f/marsh.c93109.mp4" aria-label="Мария Владимировна показывает практику «Марш на месте»"></video><button type="button" aria-label="Остановить видео"></button></div><figcaption><span>День</span>Марш на&nbsp;месте</figcaption></figure>
+<figure><div class="vid"><video muted loop playsinline preload="none" poster="f/privet.744090.webp" data-src="f/privet.ace856.mp4" aria-label="Мария Владимировна показывает практику «Приветствие с собой»"></video><button type="button" aria-label="Остановить видео"></button></div><figcaption><span>Вечер</span>Приветствие с&nbsp;собой</figcaption></figure></div></div></section>
+
 <section class="prosto" id="prosto"><div class="w dva"><div><p class="r">Так это выглядит</p><h2>Открыли, сделали, отметили</h2>
 <ol class="shag"><li><h3>Открыли</h3><p>Утром бот присылает одну практику на&nbsp;сегодня.</p></li><li><h3>Сделали</h3><p>Включили видео и&nbsp;повторяете за&nbsp;Марией Владимировной.</p></li><li><h3>Отметили</h3><p>Пара нажатий. За&nbsp;месяц видно, как вам становится.</p></li></ol>
 <div class="propal"><h3>Пропали на&nbsp;несколько дней?</h3><p>Бот напишет сам: «Я&nbsp;рядом. Сегодня просто одна практика, пять минут». Догонять ничего не&nbsp;нужно.</p></div></div>
-<div><div class="vid"><video muted loop playsinline preload="none" poster="f/praktika.ecacff.webp" data-src="f/praktika.7207bf.mp4" aria-label="Мария Владимировна показывает практику «Потягивание»"></video><button type="button" aria-label="Остановить видео"></button></div><p class="melk" style="margin-top:12px">Практика «Потягивание» из&nbsp;клуба</p>
-<div class="bot" id="u7bot"><div class="imya"><img src="f/logo.85abeb.webp" alt="" width="64" height="11">Бот клуба. Попробуйте</div><div class="lenta" aria-live="polite"></div></div></div></div></section>
+<div><div class="bot" id="u7bot"><div class="imya"><img src="f/logo.85abeb.webp" alt="" width="64" height="11">Бот клуба. Попробуйте</div><div class="lenta" aria-live="polite"></div></div></div></div></section>
 
 <section class="mes"><div class="w dva"><div><h2>Ваш первый месяц</h2><p class="lid" style="margin-top:14px">Начните с&nbsp;малого. В&nbsp;конце сравните себя с&nbsp;собой.</p></div>
 <ol><li><span>День 1</span>Короткий тест и&nbsp;простые замеры. Это ваша точка отсчёта.</li><li><span>Дни 1–5</span>Первое тепло и&nbsp;расслабление.</li><li><span>Дни 6–7</span>Короткое видео Марии Владимировны: что практика сделала с&nbsp;телом.</li><li><span>Недели 2–4</span>Практика входит в&nbsp;привычку. Многие замечают, что легче вставать и&nbsp;лучше спится.</li><li><span>День 28</span>Тот&nbsp;же тест и&nbsp;те&nbsp;же замеры. Видно, что изменилось.</li></ol></div></section>
@@ -316,11 +354,18 @@ color:var(--ten);background:var(--krem);font:400 18px/1.55 "Golos U7",system-ui,
 <dl><div><dt>Наставницы</dt><dd>Покажут, как сделать проще. Вопрос можно задать анонимно. С&nbsp;диагнозом направят к&nbsp;вашему врачу.</dd></div><div><dt>Чат клуба</dt><dd>Напишите одно слово о&nbsp;том, что почувствовали. Или просто читайте.</dd></div><div><dt>Мария Владимировна</dt><dd>Сама записывает все практики и&nbsp;раз в&nbsp;месяц проводит эфир.</dd></div></dl></div>
 <figure class="foto"><img src="f/ryadom.f62f5e.webp" alt="Мария Владимировна с коллегой, держатся за руки" width="720" height="640" loading="lazy"></figure></div></section>
 
-<section class="otl"><div class="w"><p class="r">Чем клуб отличается от&nbsp;больших программ</p><h2>Клуб полезных привычек и&nbsp;единомышленниц</h2>
-<ul><li><h3>Безопасный вход</h3><p>Вы знакомитесь со&nbsp;своим телом. Одна короткая практика в&nbsp;день, и&nbsp;вы уже начали обращать на&nbsp;него внимание.</p></li>
-<li><h3>Ритм самозаботы</h3><p>Клуб помогает его держать: бот присылает практику, а&nbsp;вы отмечаете, что сделали.</p></li>
-<li><h3>Поддержка рядом</h3><p>Другие женщины тоже каждый день делают <span class="nr">что-то</span> для себя. Можно писать в&nbsp;чат, можно просто читать.</p></li>
-<li><h3>А&nbsp;большие программы?</h3><p>Там вы учитесь системе. С&nbsp;клуба удобно начать, а&nbsp;после программы в&nbsp;нём удобно держать ритм.</p></li></ul></div></section>
+<section class="vstr"><div class="w"><p class="r">Живые встречи</p><h2>Так мы встречаемся вживую</h2>
+<p class="lid">В&nbsp;клубе то&nbsp;же тепло, только у&nbsp;вас дома.</p>
+<div class="ryadok" tabindex="0" role="region" aria-label="Живые встречи, листайте вбок">
+<figure><div class="ram"><img src="f/irk1.6745e7.webp" alt="Мария Владимировна и участница на встрече в Иркутске" width="620" height="827" loading="lazy"></div><figcaption>Иркутск, весна 2025</figcaption></figure>
+<figure><div class="vid"><video muted loop playsinline preload="none" poster="f/vmeste.6318cd.webp" data-src="f/vmeste.9e54f6.mp4" aria-label="Женщины вместе делают утреннюю практику на поляне"></video><button type="button" aria-label="Остановить видео"></button></div><figcaption>Утренняя практика на&nbsp;сплаве</figcaption></figure>
+<figure><div class="ram"><img src="f/msk.09302e.webp" alt="Встреча в Москве" width="620" height="827" loading="lazy"></div><figcaption>Москва, весна 2024</figcaption></figure>
+<figure><div class="ram"><img src="f/irk2.db70c7.webp" alt="Практика в парах в Иркутске" width="620" height="827" loading="lazy"></div><figcaption>Иркутск, практика в&nbsp;парах</figcaption></figure></div></div></section>
+
+<section class="otl"><div class="w"><p class="r">Что выбрать</p><h2>Там вы учитесь, здесь этим живёте</h2>
+<div class="srav"><div class="kl"><h3>Клуб «7&nbsp;утра»</h3><ul><li>Полезные привычки</li><li>15&nbsp;минут в&nbsp;день, можно пять</li><li>Ритм самозаботы и&nbsp;единомышленницы</li><li>Первое знакомство со&nbsp;своим телом</li></ul></div>
+<div><h3>Большая программа</h3><ul><li>Система навыков</li><li>Три месяца глубокой работы</li><li>Своя программа восстановления на&nbsp;пяти уровнях здоровья</li></ul></div></div>
+<p class="lid">С&nbsp;клуба удобно начать, а&nbsp;после программы в&nbsp;нём удобно держать ритм.</p></div></section>
 
 <section class="mv"><div class="w dva"><figure class="foto"><img src="f/mv.b1d857.webp" alt="Портрет Марии Владимировны в саду на закате" width="760" height="984" loading="lazy"></figure>
 <div><p class="r">Кто ведёт клуб</p><h2>Мария Владимировна&nbsp;К.</h2><p>Кандидат медицинских наук, врач акушер-гинеколог, остеопат, врач традиционной китайской медицины, врач спортивной медицины, клинический психолог. Мама четверых детей.</p>
@@ -335,13 +380,14 @@ color:var(--ten);background:var(--krem);font:400 18px/1.55 "Golos U7",system-ui,
 <blockquote><p>…а сейчас думаю, что неохота мне бросать клуб и практики в компании))</p><cite>Клуб «Погружение в&nbsp;своё тело», июль 2022</cite></blockquote>
 </div></div></section>
 
-<section class="zap" id="vhod"><div class="w dva"><div><p class="r">Тарифы</p><h2>Время для себя</h2>
-<fieldset class="tar"><legend>Выберите срок. Цена указана за&nbsp;весь срок.</legend>
-<label><input type="radio" name="u7t" value="Месяц, 2&nbsp;990&nbsp;₽"><span><b>Месяц</b><small>попробовать</small></span><span class="c"><b>2&nbsp;990&nbsp;₽</b><small>в&nbsp;месяц</small></span></label>
-<label><input type="radio" name="u7t" value="3&nbsp;месяца, 7&nbsp;620&nbsp;₽"><span><b>3&nbsp;месяца</b><small>−15%<br>выгода 1&nbsp;350&nbsp;₽</small></span><span class="c"><b>7&nbsp;620&nbsp;₽</b><small><s>8&nbsp;970&nbsp;₽</s> <br>2&nbsp;540&nbsp;₽ в&nbsp;месяц</small></span></label>
-<label class="gl"><input type="radio" name="u7t" value="Полгода, 12&nbsp;560&nbsp;₽" checked><span><b>Полгода</b><small>−30%<br>выгода 5&nbsp;380&nbsp;₽</small></span><span class="c"><b>12&nbsp;560&nbsp;₽</b><small><s>17&nbsp;940&nbsp;₽</s> <br>2&nbsp;093&nbsp;₽ в&nbsp;месяц</small></span></label>
-<label><input type="radio" name="u7t" value="Год, 23&nbsp;320&nbsp;₽"><span><b>Год</b><small>−35%<br>выгода 12&nbsp;560&nbsp;₽</small></span><span class="c"><b>23&nbsp;320&nbsp;₽</b><small><s>35&nbsp;880&nbsp;₽</s> <br>1&nbsp;943&nbsp;₽ в&nbsp;месяц</small></span></label>
+<section class="zap" id="vhod"><div class="w dva"><div><p class="r">Тарифы</p><h2>Что хочется сейчас?</h2>
+<fieldset class="tar"><legend>Цена указана за&nbsp;весь срок.</legend>
+<label><input type="radio" name="u7t" value="Месяц, 2&nbsp;990&nbsp;₽"><span><b>Попробовать</b><small>Месяц</small></span><span class="c"><b>2&nbsp;990&nbsp;₽</b><small>98&nbsp;₽ в&nbsp;день</small></span></label>
+<label><input type="radio" name="u7t" value="3&nbsp;месяца, 7&nbsp;620&nbsp;₽"><span><b>Поймать ритм</b><small>3&nbsp;месяца<br>выгода 1&nbsp;350&nbsp;₽</small></span><span class="c"><b>7&nbsp;620&nbsp;₽</b><small><s>8&nbsp;970&nbsp;₽</s><br>84&nbsp;₽ в&nbsp;день</small></span></label>
+<label class="gl"><input type="radio" name="u7t" value="Полгода, 12&nbsp;560&nbsp;₽" checked><span><i>Рекомендуем</i><b>Сделать привычкой</b><small>Полгода<br>выгода 5&nbsp;380&nbsp;₽</small></span><span class="c"><b>12&nbsp;560&nbsp;₽</b><small><s>17&nbsp;940&nbsp;₽</s><br>69&nbsp;₽ в&nbsp;день</small></span></label>
+<label><input type="radio" name="u7t" value="Год, 23&nbsp;320&nbsp;₽"><span><b>Жить в&nbsp;ритме</b><small>Год<br>выгода 12&nbsp;560&nbsp;₽</small></span><span class="c"><b>23&nbsp;320&nbsp;₽</b><small><s>35&nbsp;880&nbsp;₽</s><br>64&nbsp;₽ в&nbsp;день</small></span></label>
 </fieldset>
+<p class="melk vkl">Практики, бот, чат, наставницы и&nbsp;эфиры есть в&nbsp;каждом тарифе. Зачёркнуто, сколько вышло&nbsp;бы при оплате помесячно.</p>
 <ul class="spis usl"><li>Практики открываются 2&nbsp;января</li><li>Срок считается со&nbsp;2&nbsp;января, даже если оплатили раньше</li><li>Письмо за&nbsp;день до&nbsp;списания</li><li>Отмена в&nbsp;один шаг, можно поставить паузу</li><li data-do="2026-12-25T14:00:00+03:00">25&nbsp;декабря в&nbsp;12:00 по&nbsp;Москве открытие клуба с&nbsp;Марией Владимировной</li></ul>
 <p class="melk">Клуб не&nbsp;оказывает медицинских услуг и&nbsp;не&nbsp;заменяет консультацию врача. Острая боль или диагноз – сначала к&nbsp;своему врачу.</p></div>
 <div class="forma"><h3>Запись в&nbsp;клуб</h3><p class="sum" id="u7sum" aria-live="polite">Полгода, 12&nbsp;560&nbsp;₽</p><style>.u7 .mk fieldset{border:0;margin:0 0 18px;padding:0}.u7 .mk legend,.u7 .mk label.p{display:block;font-weight:600;margin-bottom:8px;padding:0}.u7 .mk .v{display:flex;align-items:center;gap:12px;min-height:48px;padding:8px 14px;margin-bottom:6px;border-radius:12px;background:#FBF5EA;cursor:pointer}.u7 .mk input[type=radio]{width:20px;height:20px;margin:0;accent-color:#18362C}.u7 .mk input.t{width:100%;min-height:52px;margin-bottom:14px;padding:10px 14px;border:1.5px solid #CDBFA6;border-radius:12px;background:#fff;color:inherit;font:inherit}.u7 .mk .kn{width:100%}.u7 .mk .pr{margin-top:12px;padding:12px 14px;border-radius:12px;background:var(--siy);font-size:16px}</style>
@@ -371,7 +417,7 @@ color:var(--ten);background:var(--krem);font:400 18px/1.55 "Golos U7",system-ui,
 </div></div></section>
 
 <section class="fin"><div class="dva" style="max-width:1160px;margin:0 auto"><figure class="foto"><img src="f/final.3834f0.webp" alt="Мария Владимировна танцует босиком на траве" width="820" height="785" loading="lazy"></figure>
-<div class="w tx"><h2>Жажда жизни начинается с&nbsp;15&nbsp;минут для себя</h2><p class="lid">«Я&nbsp;протягиваю вам свою руку. В&nbsp;добрый путь, мои дорогие!»</p><a class="kn" href="#vhod">Хочу в&nbsp;клуб</a></div></div></section>
+<div class="w tx"><h2>Жажда жизни начинается с&nbsp;15&nbsp;минут для себя</h2><p class="lid">«Я&nbsp;протягиваю вам свою руку. В&nbsp;добрый путь, мои дорогие!»</p><a class="kn" href="#vhod">Хочу такое утро</a></div></div></section>
 </main>
 <footer><div class="w"><p>Женский клуб здоровья «7&nbsp;утра» кандидата медицинских наук Марии Владимировны&nbsp;К.</p><p>Клуб не&nbsp;оказывает медицинских услуг и&nbsp;не&nbsp;заменяет консультацию врача.</p></div></footer>
 <div class="pol" id="u7pol"><span><b>2&nbsp;990&nbsp;₽</b>в&nbsp;месяц, со&nbsp;2&nbsp;января</span><a class="kn" href="#vhod">Хочу в&nbsp;клуб</a></div>
