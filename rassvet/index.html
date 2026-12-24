@@ -374,6 +374,84 @@ color:var(--ten);background:var(--krem);font:400 18px/1.55 "Golos U7",system-ui,
 .u7.t .perv .tri li{background:none;box-shadow:none}
 .u7.t .perv .fakt{grid-column:1/3;max-width:none;margin:0}
 }
+.u7 .svk{display:none}
+.u7 :is(.prosto,.ryad) .lid+[data-sv]{margin-top:14px}
+.u7.t .dast li{box-shadow:var(--sh)}
+@media(min-width:900px){.u7.t .dast li{box-shadow:none}}
+@media(max-width:899px){
+.u7.u7 section{padding:34px 0}
+.u7.u7 .perv{padding:62px 0 0}
+.u7.u7 .fin{padding:0 0 34px}
+.u7 .svk{display:flex;align-items:center;gap:10px;min-height:48px;margin-top:4px;padding:8px 0;border:0;background:none;color:inherit;font:600 17px/1.3 "Golos U7",system-ui,sans-serif;text-align:left;text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:5px;cursor:pointer}
+.u7 .svk::after{content:"";flex:none;width:9px;height:9px;border:solid;border-width:0 2px 2px 0;transform:rotate(45deg) translate(-2px,-2px)}
+.u7 .svk[aria-expanded=true]::after{transform:rotate(225deg) translate(-2px,-2px)}
+.u7 .sv:not(.otk){display:none}
+.u7 .sv.tx:not(.otk){display:block;max-height:5.6em;overflow:hidden;-webkit-mask:linear-gradient(#000 45%,transparent);mask:linear-gradient(#000 45%,transparent)}
+.u7 .lid{font-size:18px}
+.u7 h2{font-size:clamp(23px,6.7vw,30px)}
+.u7.t-nebo.t h2{font-size:clamp(24px,7vw,31px)}
+.u7.t-rassvet.t h2{font-size:clamp(30px,8.6vw,38px)}
+.u7.t-rassvet.t h1{font-size:clamp(38px,11vw,50px)}
+.u7 .cifry b,.u7.t .cifry b{font-size:min(6vw,27px)}
+.u7.t-rassvet.t .cifry b{font-size:min(7.2vw,32px)}
+.u7 .zh .w{position:relative}
+.u7 .dast{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:18px}
+.u7.u7 .dast li{display:flex;align-items:center;min-height:76px;padding:12px 14px;border:0;border-radius:18px;background:var(--bel)}
+.u7 .dast b{font-size:min(4.4vw,17px);line-height:1.3}
+.u7 .dast span{display:none}
+.u7.u7 .zh .foto{margin:12px -22px -20px}
+.u7 .zh .vid{height:min(92vw,380px)}
+.u7 .zh .vid button{bottom:84px}
+.u7 .zh .kn{position:absolute;z-index:2;left:22px;right:22px;bottom:6px;margin:0;padding-inline:12px}
+.u7.u7 .kus .ryadok{margin-top:18px}
+.u7 .kus figure{flex-basis:62%}
+.u7.u7 .podr{margin-top:14px}
+.u7 .podr .propal{padding:16px 18px}
+.u7 .podr .propal h3{font-size:18px}
+.u7 .podr .propal p{margin-top:4px;font-size:16px;line-height:1.45}
+.u7 .podr .vse{margin-top:6px}
+.u7 .bot{margin-top:14px;padding:14px 16px}
+.u7 .lenta{min-height:200px}
+.u7.u7 .ryad .foto{margin-top:8px}
+.u7 .ryad .foto img{height:min(68vw,300px);object-position:50% 12%}
+.u7 .mv .foto img{height:min(84vw,340px)}
+.u7 .mv .foto{margin-top:-14px}
+.u7 .mv h3{margin-top:18px}
+.u7 .mv .sv p:first-child{margin-top:8px}
+.u7 .cifry{margin-top:14px!important}
+.u7 .mv .cifry+.melk{margin-top:14px}
+.u7 .otz .sl{margin-top:16px}
+.u7 .otz blockquote{padding:18px 18px;gap:12px}
+.u7 .otz blockquote p{font-size:17px;line-height:1.45}
+.u7 .zhv{margin-top:18px}
+.u7 .vstr .ryadok:not(.sl) figure{flex-basis:46%}
+.u7 .vstr figcaption{margin-top:8px;font-size:16px;line-height:1.35}
+.u7 .vstr .vid button{right:6px;bottom:6px}
+.u7 .srav{margin-top:18px}
+.u7 .srav>div{padding:16px 18px}
+.u7 .srav p{margin-top:4px;font-size:17px;line-height:1.45}
+.u7 .tar{margin-top:12px}
+.u7 .tar label{padding:12px 14px;margin-top:8px}
+.u7 .tar .gl{padding-block:14px}
+.u7 .tar i{margin-bottom:4px}
+.u7 .zap .usl{margin-top:12px;padding-bottom:0}
+.u7 .zap .usl li{padding-block:4px}
+.u7 .zap .usl li::before{top:16px}
+.u7.u7 .forma{margin-top:14px;padding:20px 18px}
+.u7.u7 .forma.gc{margin-inline:-22px;padding-inline:0}
+.u7 .forma .sum{margin-bottom:0}
+.u7 .forma .fz{margin-top:20px}
+.u7 .forma .fz:not(.otk){display:block;height:0;margin:0;overflow:hidden;visibility:hidden}
+.u7 .forma .svk{justify-content:center;width:100%;min-height:56px;margin-top:14px;padding:12px 20px;border-radius:99px;background:var(--zel);color:#fff;font-size:18px;text-decoration:none}
+.u7 .forma .svk::after{display:none}
+.u7 .forma .svk[aria-expanded=true]{display:none}
+.u7 .forma.gc .svk{width:calc(100% - 74px);margin:14px 37px 12px}
+.u7 .vop .ob{margin-top:12px}
+.u7 summary{min-height:52px;padding:10px 0}
+.u7 .fin .foto img{height:min(82vw,330px)}
+.u7 .fin .tx p{margin:10px 0 18px}
+.u7 footer{padding:24px 0 92px;font-size:15px}
+}
 </style>
 </head>
 <body>
@@ -400,41 +478,41 @@ document.getElementById('u7pk').addEventListener('click',function(e){if(!e.targe
 
 <section class="zh"><div class="w dva"><div><p class="r">К&nbsp;чему ведут ежедневные практики</p><h2>7&nbsp;утра – это про жажду жизни</h2>
 <p class="lid">Жизнь, в&nbsp;которой хватает сил на&nbsp;себя.</p>
-<ul class="dast"><li><b>Легче просыпаться</b>Встаёте с&nbsp;силами и&nbsp;с&nbsp;настроением прожить этот день.</li><li><b>Больше сил до&nbsp;вечера</b>На&nbsp;близких, хобби, книги и&nbsp;что-то новое.</li><li><b>Снова чувствуете себя живой</b>Хочется двигаться, радоваться и&nbsp;строить планы.</li><li><b>Вы вкладываетесь в&nbsp;себя через 20&nbsp;лет</b>Чтобы и&nbsp;в&nbsp;возрасте двигаться легко и&nbsp;с&nbsp;удовольствием.</li></ul>
+<ul class="dast"><li><b>Легче просыпаться</b><span>Встаёте с&nbsp;силами и&nbsp;с&nbsp;настроением прожить этот день.</span></li><li><b>Больше сил до&nbsp;вечера</b><span>На&nbsp;близких, хобби, книги и&nbsp;что-то новое.</span></li><li><b>Снова чувствуете себя живой</b><span>Хочется двигаться, радоваться и&nbsp;строить планы.</span></li><li><b>Вы вкладываетесь в&nbsp;себя через 20&nbsp;лет</b><span>Чтобы и&nbsp;в&nbsp;возрасте двигаться легко и&nbsp;с&nbsp;удовольствием.</span></li></ul>
 <button class="kn" type="button" id="u7sl">Послушать Марию Владимировну</button></div>
 <div class="foto vid"><video muted loop playsinline preload="none" poster="../f/golos.680bff.webp" data-src="../f/golos.910dbd.mp4" aria-label="Мария Владимировна у деревянного дома, улыбается"></video><button type="button" aria-label="Остановить видео"></button></div></div>
 <dialog class="okno" id="u7okno" aria-label="Видео Марии Владимировны"><video controls playsinline preload="none" poster="../f/golos_zvuk.b9953d.webp" src="../f/golos_zvuk.918bd7.mp4"></video><button type="button">Закрыть</button></dialog></section>
 
 <section class="kus" id="den"><div class="w"><p class="r">Как проходит день в&nbsp;клубе</p><h2>15&nbsp;минут в&nbsp;день, чтобы улучшить самочувствие</h2>
-<p class="lid">Мы с&nbsp;вами не&nbsp;просто потягиваемся по&nbsp;утрам. Мы мягко работаем с&nbsp;оттоком желчи и&nbsp;блуждающим нервом, правильно ставим стопы, прорабатываем мышцы по&nbsp;точкам и&nbsp;выстраиваем режим для хорошего сна. Поверьте, это посильно каждой из&nbsp;нас!</p>
+<p class="lid tx" data-sv="Читать дальше">Мы с&nbsp;вами не&nbsp;просто потягиваемся по&nbsp;утрам. Мы мягко работаем с&nbsp;оттоком желчи и&nbsp;блуждающим нервом, правильно ставим стопы, прорабатываем мышцы по&nbsp;точкам и&nbsp;выстраиваем режим для хорошего сна. Поверьте, это посильно каждой из&nbsp;нас!</p>
 <div class="ryadok" tabindex="0" role="region" aria-label="Практики клуба, листайте вбок">
 <figure><div class="vid"><video muted loop playsinline preload="none" poster="../f/praktika.05c4c8.webp" data-src="../f/praktika.19264b.mp4" aria-label="Мария Владимировна показывает практику «Потягивание»"></video><button type="button" aria-label="Остановить видео"></button></div><figcaption><span>Утро, 4&nbsp;практики</span>Проснуться и&nbsp;включиться</figcaption></figure>
 <figure><div class="vid"><video muted loop playsinline preload="none" poster="../f/marsh.b3ea45.webp" data-src="../f/marsh.c93109.mp4" aria-label="Мария Владимировна показывает практику «Марш на месте»"></video><button type="button" aria-label="Остановить видео"></button></div><figcaption><span>День, 7&nbsp;практик</span>Взбодриться и&nbsp;расправить плечи</figcaption></figure>
 <figure><div class="vid"><video muted loop playsinline preload="none" poster="../f/privet.744090.webp" data-src="../f/privet.ace856.mp4" aria-label="Мария Владимировна показывает практику «Приветствие с собой»"></video><button type="button" aria-label="Остановить видео"></button></div><figcaption><span>Вечер, 3&nbsp;практики</span>Расслабиться и&nbsp;спокойно уснуть</figcaption></figure></div>
 <div class="podr"><div class="propal"><h3>В&nbsp;занятой день одна практика на&nbsp;5&nbsp;минут</h3><p>Сделали её, и&nbsp;день засчитан. Главное правило – получать от&nbsp;практики удовольствие и&nbsp;слушать отклик тела.</p></div>
-<div class="vse"><details><summary>Все 17&nbsp;практик</summary><ul class="spis"><li>Утро: потягивание в&nbsp;постели и&nbsp;растирание ушных раковин; мой позвоночник – упругий ствол, пока чистите зубы; стопы и&nbsp;правильный шаг; сухожильный шлем</li><li>День: дыхательная волна; поклоны перед едой; освобождение шеи; марш на&nbsp;месте; простукивание тела палкой; нейролимфатические точки; упражнения с&nbsp;фитнес-резинкой</li><li>Вечер: приветствие с&nbsp;собой и&nbsp;близкими; массаж живота; ритуал для сна</li><li>Одна пятиминутная и&nbsp;две с&nbsp;замерами, для первого и&nbsp;28-го дня</li></ul></details>
+<div class="vse" data-sv="Все практики, темы и&nbsp;первый месяц"><details><summary>Все 17&nbsp;практик</summary><ul class="spis"><li>Утро: потягивание в&nbsp;постели и&nbsp;растирание ушных раковин; мой позвоночник – упругий ствол, пока чистите зубы; стопы и&nbsp;правильный шаг; сухожильный шлем</li><li>День: дыхательная волна; поклоны перед едой; освобождение шеи; марш на&nbsp;месте; простукивание тела палкой; нейролимфатические точки; упражнения с&nbsp;фитнес-резинкой</li><li>Вечер: приветствие с&nbsp;собой и&nbsp;близкими; массаж живота; ритуал для сна</li><li>Одна пятиминутная и&nbsp;две с&nbsp;замерами, для первого и&nbsp;28-го дня</li></ul></details>
 <details><summary>Каждый месяц новая тема</summary><p class="vd">Тему выбирают участницы голосованием. Всё, что открылось раньше, остаётся с&nbsp;вами, пока идёт подписка.</p><ul class="spis"><li>Энергия и&nbsp;бодрость</li><li>Спокойствие и&nbsp;крепкий сон</li><li>Пять уровней здоровья</li><li>Живот и&nbsp;пищеварение</li><li>Спина, шея, поясница</li><li>Суставы</li><li>Тазовое дно</li><li>Лёгкий цикл</li><li>Лицо и&nbsp;молодость</li><li>Забота и&nbsp;самомассаж</li><li>Мягкий возраст 45+</li></ul></details>
 <details><summary>Ваш первый месяц</summary><p class="vd">Через 28&nbsp;дней вы сравните, как было и&nbsp;как стало.</p><ul class="spis"><li>День 1: короткий тест и&nbsp;простые замеры, это равновесие, объём груди на&nbsp;вдохе, пульс после лестницы</li><li>Недели 2–3: привычка закрепляется, многие замечают, что легче вставать и&nbsp;лучше спится</li><li>День 28: повторяете тест и&nbsp;замеры и&nbsp;сравниваете себя только с&nbsp;собой</li></ul></details>
 <details><summary>Почему сразу пять уровней здоровья</summary><p class="vd">Каждая практика затрагивает сразу несколько уровней: эмоции, энергию, биомеханику, биохимию, а&nbsp;все они держатся на&nbsp;соединительной ткани. Поэтому одна практика может помочь и&nbsp;спине, и&nbsp;сну, и&nbsp;настроению.</p></details></div></div></div></section>
 
 <section class="prosto" id="prosto"><div class="w dva"><div><p class="r">Бот клуба</p><h2>Каждое утро бот пишет вам от&nbsp;Марии Владимировны</h2>
 <p class="lid">Напомнит о&nbsp;практике и&nbsp;спросит, как спали и&nbsp;сколько сил.</p>
-<p>Вы отвечаете в&nbsp;пару нажатий, а&nbsp;отметки попадают в&nbsp;ваш личный кабинет. За&nbsp;месяц складывается картина, как меняется ваше состояние.</p>
-<p>Пропустили день, и&nbsp;бот пришлёт голосовое Марии Владимировны, чтобы было легче вернуться. Попробуйте сами, кнопки работают.</p></div>
+<div data-sv="Как это работает"><p>Вы отвечаете в&nbsp;пару нажатий, а&nbsp;отметки попадают в&nbsp;ваш личный кабинет. За&nbsp;месяц складывается картина, как меняется ваше состояние.</p>
+<p>Пропустили день, и&nbsp;бот пришлёт голосовое Марии Владимировны, чтобы было легче вернуться. Попробуйте сами, кнопки работают.</p></div></div>
 <div><div class="bot" id="u7bot"><div class="imya"><img src="../f/logo.85abeb.webp" alt="" width="64" height="11">Бот клуба. Попробуйте</div><div class="lenta" aria-live="polite"></div></div></div></div></section>
 
 <section class="ryad" id="ryadom"><div class="w dva"><div><p class="r">Поддержка клуба</p><h2>Наставница рядом и&nbsp;ответит на&nbsp;вопрос</h2>
 <p class="lid">Два раза в&nbsp;неделю наставницы разбирают вопросы по&nbsp;практикам. Если практика неудобна или непонятна, подскажут, как сделать проще.</p>
-<p>Вопрос можно оставить заранее, в&nbsp;том числе анонимно. С&nbsp;диагнозом направят к&nbsp;вашему врачу.</p>
-<p>А&nbsp;в&nbsp;чате клуба после практики можно написать одно слово о&nbsp;том, что почувствовали. Можно и&nbsp;не&nbsp;писать, практика всё равно считается.</p></div>
+<div data-sv="Как задать вопрос"><p>Вопрос можно оставить заранее, в&nbsp;том числе анонимно. С&nbsp;диагнозом направят к&nbsp;вашему врачу.</p>
+<p>А&nbsp;в&nbsp;чате клуба после практики можно написать одно слово о&nbsp;том, что почувствовали. Можно и&nbsp;не&nbsp;писать, практика всё равно считается.</p></div></div>
 <figure class="foto"><img src="../f/ryadom.f62f5e.webp" alt="Мария Владимировна с коллегой, держатся за руки" width="720" height="640" loading="lazy"></figure></div></section>
 
 <section class="mv"><div class="w dva"><figure class="foto"><img src="../f/mv.b1d857.webp" alt="Портрет Марии Владимировны в саду на закате" width="760" height="984" loading="lazy"></figure>
 <div><p class="r">Практики ведёт</p><h2>Мария Владимировна&nbsp;К.</h2>
 <p class="lid">Все практики для клуба записывает сама. К&nbsp;началу и&nbsp;к&nbsp;итогу каждой недели присылает короткое голосовое, а&nbsp;раз в&nbsp;месяц выходит к&nbsp;клубу в&nbsp;эфир.</p>
 <h3>Почему я&nbsp;создала этот клуб</h3>
-<p>Мои дорогие, я&nbsp;и&nbsp;сама много лет училась заботиться о&nbsp;себе. 15&nbsp;лет назад в&nbsp;ответ на&nbsp;задание моего психотерапевта: «Выдели 5&nbsp;минут в&nbsp;день для себя!», – я&nbsp;расплакалась: «Это невозможно!». Сегодня&nbsp;же в&nbsp;каждом дне моей жизни есть час домашнего санатория.</p>
-<p>Клуба для каждой у&nbsp;нас не&nbsp;было, и&nbsp;я&nbsp;приняла решение его создать. Никто не&nbsp;будет ругать вас за&nbsp;пропущенный день, просто возвращайтесь и&nbsp;сделайте практику сегодня. Я&nbsp;вижу это у&nbsp;своих учениц: стоит начать, и&nbsp;через пару недель многие говорят мне: «Как&nbsp;же мне хорошо в&nbsp;моём теле!»</p>
+<div class="tx" data-sv="Читать дальше"><p>Мои дорогие, я&nbsp;и&nbsp;сама много лет училась заботиться о&nbsp;себе. 15&nbsp;лет назад в&nbsp;ответ на&nbsp;задание моего психотерапевта: «Выдели 5&nbsp;минут в&nbsp;день для себя!», – я&nbsp;расплакалась: «Это невозможно!». Сегодня&nbsp;же в&nbsp;каждом дне моей жизни есть час домашнего санатория.</p>
+<p>Клуба для каждой у&nbsp;нас не&nbsp;было, и&nbsp;я&nbsp;приняла решение его создать. Никто не&nbsp;будет ругать вас за&nbsp;пропущенный день, просто возвращайтесь и&nbsp;сделайте практику сегодня. Я&nbsp;вижу это у&nbsp;своих учениц: стоит начать, и&nbsp;через пару недель многие говорят мне: «Как&nbsp;же мне хорошо в&nbsp;моём теле!»</p></div>
 <ul class="cifry"><li><b>25&nbsp;лет</b>клинической практики</li><li><b>25&nbsp;000+</b>пациентов</li><li><b>12&nbsp;000+</b>учеников</li></ul>
 <p class="melk">Кандидат медицинских наук, врач акушер-гинеколог, остеопат, врач традиционной китайской медицины, врач спортивной медицины, клинический психолог. Мама четверых детей.</p></div></div></section>
 
@@ -462,10 +540,10 @@ document.getElementById('u7pk').addEventListener('click',function(e){if(!e.targe
 <label class="gl"><input type="radio" name="u7t" value="Полгода, 12&nbsp;560&nbsp;₽" checked><span><i>Рекомендуем</i><b>Сделать привычкой</b><small>Полгода<br>выгода 5&nbsp;380&nbsp;₽</small></span><span class="c"><b>12&nbsp;560&nbsp;₽</b><small><s>17&nbsp;940&nbsp;₽</s><br>69&nbsp;₽ в&nbsp;день</small></span></label>
 <label><input type="radio" name="u7t" value="Год, 23&nbsp;320&nbsp;₽"><span><b>Жить в&nbsp;ритме</b><small>Год<br>выгода 12&nbsp;560&nbsp;₽</small></span><span class="c"><b>23&nbsp;320&nbsp;₽</b><small><s>35&nbsp;880&nbsp;₽</s><br>64&nbsp;₽ в&nbsp;день</small></span></label>
 </fieldset>
-<p class="melk vkl">Практики, бот, чат, наставницы и&nbsp;эфиры есть в&nbsp;каждом тарифе. Со&nbsp;второго месяца откроются ещё два курса по&nbsp;9&nbsp;практик. Зачёркнуто, сколько вышло&nbsp;бы при оплате помесячно.</p>
 <ul class="spis usl"><li>Практики открываются 2&nbsp;января, и&nbsp;срок считается с&nbsp;этого дня, даже если оплатили раньше</li><li>Письмо за&nbsp;день до&nbsp;списания</li><li>Отмена в&nbsp;один шаг, можно поставить паузу</li></ul>
-<p class="melk">Клуб не&nbsp;оказывает медицинских услуг и&nbsp;не&nbsp;заменяет консультацию врача. Острая боль или диагноз – сначала к&nbsp;своему врачу.</p></div>
-<div class="forma"><h3>Запись в&nbsp;клуб</h3><p class="sum" id="u7sum" aria-live="polite">Полгода, 12&nbsp;560&nbsp;₽</p><style>.u7 .mk fieldset{border:0;margin:0 0 18px;padding:0}.u7 .mk legend,.u7 .mk label.p{display:block;font-weight:600;margin-bottom:8px;padding:0}.u7 .mk .v{display:flex;align-items:center;gap:12px;min-height:48px;padding:8px 14px;margin-bottom:6px;border-radius:12px;background:#FBF5EA;cursor:pointer}.u7 .mk input[type=radio]{width:20px;height:20px;margin:0;accent-color:#18362C}.u7 .mk input.t{width:100%;min-height:52px;margin-bottom:14px;padding:10px 14px;border:1.5px solid #CDBFA6;border-radius:12px;background:#fff;color:inherit;font:inherit}.u7 .mk .kn{width:100%}.u7 .mk .pr{margin-top:12px;padding:12px 14px;border-radius:12px;background:var(--siy);font-size:16px}</style>
+<div data-sv="Что входит в&nbsp;каждый тариф"><p class="melk vkl">Практики, бот, чат, наставницы и&nbsp;эфиры есть в&nbsp;каждом тарифе. Со&nbsp;второго месяца откроются ещё два курса по&nbsp;9&nbsp;практик. Зачёркнуто, сколько вышло&nbsp;бы при оплате помесячно.</p>
+<p class="melk">Клуб не&nbsp;оказывает медицинских услуг и&nbsp;не&nbsp;заменяет консультацию врача. Острая боль или диагноз – сначала к&nbsp;своему врачу.</p></div></div>
+<div class="forma"><h3>Запись в&nbsp;клуб</h3><p class="sum" id="u7sum" aria-live="polite">Полгода, 12&nbsp;560&nbsp;₽</p><div class="fz" data-sv="Перейти к&nbsp;записи"><style>.u7 .mk fieldset{border:0;margin:0 0 18px;padding:0}.u7 .mk legend,.u7 .mk label.p{display:block;font-weight:600;margin-bottom:8px;padding:0}.u7 .mk .v{display:flex;align-items:center;gap:12px;min-height:48px;padding:8px 14px;margin-bottom:6px;border-radius:12px;background:#FBF5EA;cursor:pointer}.u7 .mk input[type=radio]{width:20px;height:20px;margin:0;accent-color:#18362C}.u7 .mk input.t{width:100%;min-height:52px;margin-bottom:14px;padding:10px 14px;border:1.5px solid #CDBFA6;border-radius:12px;background:#fff;color:inherit;font:inherit}.u7 .mk .kn{width:100%}.u7 .mk .pr{margin-top:12px;padding:12px 14px;border-radius:12px;background:var(--siy);font-size:16px}</style>
 <form class="mk" onsubmit="this.querySelector('.pr').textContent='Это тестовая страница: заявка никуда не ушла.';return false">
 <fieldset><legend>Как вы обычно просыпаетесь?</legend><label class="v"><input type="radio" name="a">Бодрой и отдохнувшей</label><label class="v"><input type="radio" name="a">Уже уставшей</label><label class="v"><input type="radio" name="a">Сплю, но не высыпаюсь</label></fieldset>
 <fieldset><legend>Что хочется вернуть первым?</legend><label class="v"><input type="radio" name="b">Силы по утрам</label><label class="v"><input type="radio" name="b">Спокойный сон</label><label class="v"><input type="radio" name="b">Лёгкость в шее и спине</label><label class="v"><input type="radio" name="b">Спокойствие</label></fieldset>
@@ -473,7 +551,7 @@ document.getElementById('u7pk').addEventListener('click',function(e){if(!e.targe
 <fieldset><legend>Где вам удобнее получать практики?</legend><label class="v"><input type="radio" name="d">MAX</label><label class="v"><input type="radio" name="d">Telegram</label></fieldset>
 <label class="p" for="mk1">Как к вам обращаться</label><input class="t" id="mk1" autocomplete="off"><label class="p" for="mk2">Почта</label><input class="t" id="mk2" type="email" autocomplete="off"><label class="p" for="mk3">Телефон</label><input class="t" id="mk3" type="tel" autocomplete="off">
 <button class="kn">Записаться в первую волну</button><p class="pr" role="status">Макет формы для проверки. Заявка отсюда не отправляется, данные не сохраняются.</p></form>
-</div></div></section>
+</div></div></div></section>
 
 <section class="vop" id="voprosy"><div class="w dva"><h2>Что спрашивают чаще всего</h2><div class="ob">
 <details><summary>Когда начнётся клуб?</summary><p>Практики откроются 2&nbsp;января. <span data-do="2026-12-25T14:00:00+03:00">25&nbsp;декабря в&nbsp;12:00 по&nbsp;Москве Мария Владимировна откроет клуб на&nbsp;онлайн-встрече. </span>Срок считается со&nbsp;2&nbsp;января, а&nbsp;не&nbsp;со&nbsp;дня оплаты.</p></details>
@@ -501,6 +579,8 @@ document.getElementById('u7pk').addEventListener('click',function(e){if(!e.targe
 <script>
 (function(){
 var K=document.getElementById('u7'),$=function(s,e){return Array.prototype.slice.call((e||K).querySelectorAll(s))};
+$('[data-sv]').forEach(function(e,i){var t=e.getAttribute('data-sv'),k=document.createElement('button');k.type='button';k.className='svk';k.textContent=t;e.id=e.id||'u7sv'+i;e.classList.add('sv');k.setAttribute('aria-expanded',false);k.setAttribute('aria-controls',e.id);
+k.addEventListener('click',function(){var o=e.classList.toggle('otk');k.setAttribute('aria-expanded',o);k.textContent=o?'Свернуть':t;if(!o&&e.getBoundingClientRect().top<0)e.parentNode.scrollIntoView()});e.parentNode.insertBefore(k,e.nextSibling)});
 $('[data-do]').forEach(function(e){if(Date.now()>Date.parse(e.getAttribute('data-do')))e.parentNode.removeChild(e)});
 var V=[['Утро','Потягивание в постели','Три минуты, ещё до того, как встали.'],['День','Освобождение шеи','Два раза в день, когда шея просит внимания.'],['День','Дыхательная волна','Короткая практика, когда хочется взбодриться.'],['Вечер','Ритуал для сна','Вечер без телефона, лечь спать до 22:30.'],['Вечер','Приветствие с собой','Несколько спокойных минут только для вас.']];
 var b=$('#u7vyb button'),o=document.getElementById('u7otv');
