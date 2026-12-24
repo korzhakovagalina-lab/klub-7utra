@@ -367,6 +367,32 @@ color:var(--ten);background:var(--krem);font:400 18px/1.55 "Golos U7",system-ui,
 .u7 .fin .tx p{margin:10px 0 18px}
 .u7 footer{padding:24px 0 92px;font-size:15px}
 }
+.u7 :is(p,li) b{font-weight:600}
+.u7.u7 .pl{margin:18px 0 0;padding:20px;border-radius:22px;background:#fff;box-shadow:0 14px 34px -20px rgba(70,50,20,.38);text-align:left}
+.u7.t.t .pl{box-shadow:var(--sh)}
+.u7.u7 .pl p{margin:0;font-size:18px;line-height:1.55;text-align:left}
+.u7.u7 .pl p+p,.u7.u7 .pl p+[data-sv],.u7.u7 .pl [data-sv] p+p{margin-top:12px}
+.u7.u7 .pl h3{margin:0 0 8px}
+.u7.u7 .pl .svk{margin:6px 0 -10px}
+.u7 .lid+.lid{margin-top:10px}
+.u7.u7 .fakt.pl{margin-top:14px;padding:16px 18px;max-width:none}
+.u7.u7 .fakt.pl p{font-size:17px;line-height:1.45}
+.u7.u7 .fakt.pl p+p{margin-top:6px;text-wrap:balance}
+.u7.u7 .propal p+p,.u7.u7 .srav p+p{margin-top:8px}
+.u7.u7 .fin .pl{margin-bottom:20px}
+.u7.u7 .mv .pl+.cifry{margin-top:26px!important}
+.u7.u7 .usl.pl{padding:12px 18px}
+.u7.u7 .vkl~.melk{margin-top:10px}
+.u7.u7 .vop .ob{margin-top:18px;padding:4px 20px;border-radius:22px;background:#fff;box-shadow:0 14px 34px -20px rgba(70,50,20,.38)}
+.u7.u7 .vop .ob>details:last-child{border-bottom:0}
+.u7 .vop details p+p{margin-top:-8px}
+@media(min-width:900px){
+.u7.u7 .pl{padding:26px 28px}
+.u7.u7 .fakt.pl{padding:18px 20px;max-width:440px}
+.u7.u7 .vop .ob{margin-top:0;padding:8px 30px}
+.u7.u7 .kus>.w>.pl{max-width:820px}
+.u7.t-rassvet.t .kus>.w>.pl{margin-inline:auto}
+}
 </style>
 </head>
 <body>
@@ -385,58 +411,67 @@ document.getElementById('u7pk').addEventListener('click',function(e){if(!e.targe
 <div class="w">
 <div class="tx"><p class="r">Женский клуб здоровья «7&nbsp;утра»</p>
 <h1>Утро, когда хочется жить и&nbsp;творить</h1>
-<p class="lid">Простые практики на&nbsp;15&nbsp;минут в&nbsp;день и&nbsp;мягкая забота о&nbsp;себе вместе с&nbsp;врачом-остеопатом Марией Владимировной.</p></div>
+<p class="lid"><b>Простые практики на&nbsp;15&nbsp;минут в&nbsp;день</b> и&nbsp;мягкая забота о&nbsp;себе вместе с&nbsp;врачом-остеопатом Марией Владимировной.</p></div>
 <div class="foto"><picture><source media="(min-width:900px)" srcset="f/hero_d.f29d4a.webp"><img src="f/hero_m.1a911a.webp" alt="Мария Владимировна раскинула руки у цветущей сирени" width="780" height="688" fetchpriority="high"></picture></div>
 <div class="niz"><ul class="tri"><li><b>17</b>видеопрактик</li><li><b>Бот</b>напомнит</li><li><b>Наставницы</b>ответят</li></ul><a class="kn" href="#vhod">Хочу такое утро</a>
-<p class="fakt"><b>Начинаем 2&nbsp;января.</b> 2&nbsp;990&nbsp;₽ в&nbsp;месяц, а&nbsp;при оплате за&nbsp;полгода выходит 2&nbsp;093&nbsp;₽<span data-do="2026-12-25T14:00:00+03:00"><br>Открытие клуба с&nbsp;Марией Владимировной 25&nbsp;декабря в&nbsp;12:00 по&nbsp;Москве</span></p></div>
+<div class="fakt pl"><p><b>Начинаем 2&nbsp;января.</b></p><p><b>2&nbsp;990&nbsp;₽</b> в&nbsp;месяц, а&nbsp;при оплате за&nbsp;полгода выходит <b>2&nbsp;093&nbsp;₽</b></p><p data-do="2026-12-25T14:00:00+03:00">Открытие клуба с&nbsp;Марией Владимировной <b>25&nbsp;декабря в&nbsp;12:00</b> по&nbsp;Москве</p></div></div>
 </div></section>
 
 <section class="zh"><div class="w dva"><div><p class="r">К&nbsp;чему ведут ежедневные практики</p><h2>7&nbsp;утра – это про жажду жизни</h2>
-<p class="lid">Жизнь, в&nbsp;которой хватает сил на&nbsp;себя.</p>
+<p class="lid">Жизнь, в&nbsp;которой <b>хватает сил на&nbsp;себя.</b></p>
 <ul class="dast"><li><b>Легче просыпаться</b><span>Встаёте с&nbsp;силами и&nbsp;с&nbsp;настроением прожить этот день.</span></li><li><b>Больше сил до&nbsp;вечера</b><span>На&nbsp;близких, хобби, книги и&nbsp;что-то новое.</span></li><li><b>Снова чувствуете себя живой</b><span>Хочется двигаться, радоваться и&nbsp;строить планы.</span></li><li><b>Вы вкладываетесь в&nbsp;себя через 20&nbsp;лет</b><span>Чтобы и&nbsp;в&nbsp;возрасте двигаться легко и&nbsp;с&nbsp;удовольствием.</span></li></ul>
 <button class="kn" type="button" id="u7sl">Послушать Марию Владимировну</button></div>
 <div class="foto vid"><video muted loop playsinline preload="none" poster="f/golos.680bff.webp" data-src="f/golos.910dbd.mp4" aria-label="Мария Владимировна у деревянного дома, улыбается"></video><button type="button" aria-label="Остановить видео"></button></div></div>
 <dialog class="okno" id="u7okno" aria-label="Видео Марии Владимировны"><video controls playsinline preload="none" poster="f/golos_zvuk.b9953d.webp" src="f/golos_zvuk.918bd7.mp4"></video><button type="button">Закрыть</button></dialog></section>
 
 <section class="kus" id="den"><div class="w"><p class="r">Как проходит день в&nbsp;клубе</p><h2>15&nbsp;минут в&nbsp;день, чтобы улучшить самочувствие</h2>
-<p class="lid tx" data-sv="Читать дальше">Мы с&nbsp;вами не&nbsp;просто потягиваемся по&nbsp;утрам. Мы мягко работаем с&nbsp;оттоком желчи и&nbsp;блуждающим нервом, правильно ставим стопы, прорабатываем мышцы по&nbsp;точкам и&nbsp;выстраиваем режим для хорошего сна. Поверьте, это посильно каждой из&nbsp;нас!</p>
+<div class="pl"><p><b>Мы с&nbsp;вами не&nbsp;просто потягиваемся по&nbsp;утрам.</b></p><div data-sv="Читать дальше"><p>Мы мягко работаем с&nbsp;<b>оттоком желчи</b> и&nbsp;<b>блуждающим нервом</b>, правильно ставим <b>стопы</b>, прорабатываем <b>мышцы по&nbsp;точкам</b> и&nbsp;выстраиваем режим для <b>хорошего сна</b>.</p><p>Поверьте, это посильно каждой из&nbsp;нас!</p></div></div>
 <div class="ryadok" tabindex="0" role="region" aria-label="Практики клуба, листайте вбок">
 <figure><div class="vid"><video muted loop playsinline preload="none" poster="f/praktika.05c4c8.webp" data-src="f/praktika.19264b.mp4" aria-label="Мария Владимировна показывает практику «Потягивание»"></video><button type="button" aria-label="Остановить видео"></button></div><figcaption><span>Утро, 4&nbsp;практики</span>Проснуться и&nbsp;включиться</figcaption></figure>
 <figure><div class="vid"><video muted loop playsinline preload="none" poster="f/marsh.b3ea45.webp" data-src="f/marsh.c93109.mp4" aria-label="Мария Владимировна показывает практику «Марш на месте»"></video><button type="button" aria-label="Остановить видео"></button></div><figcaption><span>День, 7&nbsp;практик</span>Взбодриться и&nbsp;расправить плечи</figcaption></figure>
 <figure><div class="vid"><video muted loop playsinline preload="none" poster="f/privet.744090.webp" data-src="f/privet.ace856.mp4" aria-label="Мария Владимировна показывает практику «Приветствие с собой»"></video><button type="button" aria-label="Остановить видео"></button></div><figcaption><span>Вечер, 3&nbsp;практики</span>Расслабиться и&nbsp;спокойно уснуть</figcaption></figure></div>
-<div class="podr"><div class="propal"><h3>В&nbsp;занятой день одна практика на&nbsp;5&nbsp;минут</h3><p>Сделали её, и&nbsp;день засчитан. Главное правило – получать от&nbsp;практики удовольствие и&nbsp;слушать отклик тела.</p></div>
-<div class="vse" data-sv="Все практики, темы и&nbsp;первый месяц"><details><summary>Все 17&nbsp;практик</summary><ul class="spis"><li>Утро: потягивание в&nbsp;постели и&nbsp;растирание ушных раковин; мой позвоночник – упругий ствол, пока чистите зубы; стопы и&nbsp;правильный шаг; сухожильный шлем</li><li>День: дыхательная волна; поклоны перед едой; освобождение шеи; марш на&nbsp;месте; простукивание тела палкой; нейролимфатические точки; упражнения с&nbsp;фитнес-резинкой</li><li>Вечер: приветствие с&nbsp;собой и&nbsp;близкими; массаж живота; ритуал для сна</li><li>Одна пятиминутная и&nbsp;две с&nbsp;замерами, для первого и&nbsp;28-го дня</li></ul></details>
-<details><summary>Каждый месяц новая тема</summary><p class="vd">Тему выбирают участницы голосованием. Всё, что открылось раньше, остаётся с&nbsp;вами, пока идёт подписка.</p><ul class="spis"><li>Энергия и&nbsp;бодрость</li><li>Спокойствие и&nbsp;крепкий сон</li><li>Пять уровней здоровья</li><li>Живот и&nbsp;пищеварение</li><li>Спина, шея, поясница</li><li>Суставы</li><li>Тазовое дно</li><li>Лёгкий цикл</li><li>Лицо и&nbsp;молодость</li><li>Забота и&nbsp;самомассаж</li><li>Мягкий возраст 45+</li></ul></details>
-<details><summary>Ваш первый месяц</summary><p class="vd">Через 28&nbsp;дней вы сравните, как было и&nbsp;как стало.</p><ul class="spis"><li>День 1: короткий тест и&nbsp;простые замеры, это равновесие, объём груди на&nbsp;вдохе, пульс после лестницы</li><li>Недели 2–3: привычка закрепляется, многие замечают, что легче вставать и&nbsp;лучше спится</li><li>День 28: повторяете тест и&nbsp;замеры и&nbsp;сравниваете себя только с&nbsp;собой</li></ul></details>
-<details><summary>Почему сразу пять уровней здоровья</summary><p class="vd">Каждая практика затрагивает сразу несколько уровней: эмоции, энергию, биомеханику, биохимию, а&nbsp;все они держатся на&nbsp;соединительной ткани. Поэтому одна практика может помочь и&nbsp;спине, и&nbsp;сну, и&nbsp;настроению.</p></details></div></div></div></section>
+<div class="podr"><div class="propal"><h3>В&nbsp;занятой день одна практика на&nbsp;5&nbsp;минут</h3><p>Сделали её, и&nbsp;день засчитан.</p><p>Главное правило – <b>получать от&nbsp;практики удовольствие</b> и&nbsp;слушать отклик тела.</p></div>
+<div class="vse" data-sv="Все практики, темы и&nbsp;первый месяц"><details><summary>Все 17&nbsp;практик</summary><ul class="spis"><li><b>Утро:</b> потягивание в&nbsp;постели и&nbsp;растирание ушных раковин; мой позвоночник – упругий ствол, пока чистите зубы; стопы и&nbsp;правильный шаг; сухожильный шлем</li><li><b>День:</b> дыхательная волна; поклоны перед едой; освобождение шеи; марш на&nbsp;месте; простукивание тела палкой; нейролимфатические точки; упражнения с&nbsp;фитнес-резинкой</li><li><b>Вечер:</b> приветствие с&nbsp;собой и&nbsp;близкими; массаж живота; ритуал для сна</li><li>Одна пятиминутная и&nbsp;две с&nbsp;замерами, для первого и&nbsp;28-го дня</li></ul></details>
+<details><summary>Каждый месяц новая тема</summary><p class="vd"><b>Тему выбирают участницы</b> голосованием.</p><p class="vd">Всё, что открылось раньше, <b>остаётся с&nbsp;вами</b>, пока идёт подписка.</p><ul class="spis"><li>Энергия и&nbsp;бодрость</li><li>Спокойствие и&nbsp;крепкий сон</li><li>Пять уровней здоровья</li><li>Живот и&nbsp;пищеварение</li><li>Спина, шея, поясница</li><li>Суставы</li><li>Тазовое дно</li><li>Лёгкий цикл</li><li>Лицо и&nbsp;молодость</li><li>Забота и&nbsp;самомассаж</li><li>Мягкий возраст 45+</li></ul></details>
+<details><summary>Ваш первый месяц</summary><p class="vd">Через 28&nbsp;дней вы сравните, как было и&nbsp;как стало.</p><ul class="spis"><li><b>День 1:</b> короткий тест и&nbsp;простые замеры, это равновесие, объём груди на&nbsp;вдохе, пульс после лестницы</li><li><b>Недели 2–3:</b> привычка закрепляется, многие замечают, что легче вставать и&nbsp;лучше спится</li><li><b>День 28:</b> повторяете тест и&nbsp;замеры и&nbsp;сравниваете себя только с&nbsp;собой</li></ul></details>
+<details><summary>Почему сразу пять уровней здоровья</summary><p class="vd">Каждая практика затрагивает сразу несколько уровней: эмоции, энергию, биомеханику, биохимию, а&nbsp;все они держатся на&nbsp;<b>соединительной ткани</b>.</p><p class="vd">Поэтому одна практика может помочь <b>и&nbsp;спине, и&nbsp;сну, и&nbsp;настроению.</b></p></details></div></div></div></section>
 
 <section class="prosto" id="prosto"><div class="w dva"><div><p class="r">Бот клуба</p><h2>Каждое утро бот пишет вам от&nbsp;Марии Владимировны</h2>
-<p class="lid">Напомнит о&nbsp;практике и&nbsp;спросит, как спали и&nbsp;сколько сил.</p>
-<div data-sv="Как это работает"><p>Вы отвечаете в&nbsp;пару нажатий, а&nbsp;отметки попадают в&nbsp;ваш личный кабинет. За&nbsp;месяц складывается картина, как меняется ваше состояние.</p>
-<p>Пропустили день, и&nbsp;бот пришлёт голосовое Марии Владимировны, чтобы было легче вернуться. Попробуйте сами, кнопки работают.</p></div></div>
+<p class="lid"><b>Напомнит о&nbsp;практике</b> и&nbsp;спросит, как спали и&nbsp;сколько сил.</p>
+<div data-sv="Как это работает"><p>Вы отвечаете <b>в&nbsp;пару нажатий</b>, а&nbsp;отметки попадают в&nbsp;ваш личный кабинет.</p>
+<p>За&nbsp;месяц складывается картина, <b>как меняется ваше состояние.</b></p>
+<p>Пропустили день, и&nbsp;бот пришлёт <b>голосовое Марии Владимировны</b>, чтобы было легче вернуться.</p>
+<p>Попробуйте сами, кнопки работают.</p></div></div>
 <div><div class="bot" id="u7bot"><div class="imya"><img src="f/logo.85abeb.webp" alt="" width="64" height="11">Бот клуба. Попробуйте</div><div class="lenta" aria-live="polite"></div></div></div></div></section>
 
 <section class="ryad" id="ryadom"><div class="w dva"><div><p class="r">Поддержка клуба</p><h2>Наставница рядом и&nbsp;ответит на&nbsp;вопрос</h2>
-<p class="lid">Два раза в&nbsp;неделю наставницы разбирают вопросы по&nbsp;практикам. Если практика неудобна или непонятна, подскажут, как сделать проще.</p>
-<div data-sv="Как задать вопрос"><p>Вопрос можно оставить заранее, в&nbsp;том числе анонимно. С&nbsp;диагнозом направят к&nbsp;вашему врачу.</p>
-<p>А&nbsp;в&nbsp;чате клуба после практики можно написать одно слово о&nbsp;том, что почувствовали. Можно и&nbsp;не&nbsp;писать, практика всё равно считается.</p></div></div>
+<div class="pl"><p><b>Два раза в&nbsp;неделю</b> наставницы разбирают вопросы по&nbsp;практикам.</p>
+<p>Если практика неудобна или непонятна, <b>подскажут, как сделать проще.</b></p>
+<div data-sv="Как задать вопрос"><p>Вопрос можно оставить заранее, <b>в&nbsp;том числе анонимно</b>. С&nbsp;диагнозом направят к&nbsp;вашему врачу.</p>
+<p>А&nbsp;в&nbsp;чате клуба после практики можно написать <b>одно слово</b> о&nbsp;том, что почувствовали.</p>
+<p>Можно и&nbsp;не&nbsp;писать, практика всё равно считается.</p></div></div></div>
 <figure class="foto"><img src="f/ryadom.f62f5e.webp" alt="Мария Владимировна с коллегой, держатся за руки" width="720" height="640" loading="lazy"></figure></div></section>
 
 <section class="mv"><div class="w dva"><figure class="foto"><img src="f/mv.b1d857.webp" alt="Портрет Марии Владимировны в саду на закате" width="760" height="984" loading="lazy"></figure>
 <div><p class="r">Практики ведёт</p><h2>Мария Владимировна&nbsp;К.</h2>
-<p class="lid">Все практики для клуба записывает сама. К&nbsp;началу и&nbsp;к&nbsp;итогу каждой недели присылает короткое голосовое, а&nbsp;раз в&nbsp;месяц выходит к&nbsp;клубу в&nbsp;эфир.</p>
-<h3>Почему я&nbsp;создала этот клуб</h3>
-<div class="tx" data-sv="Читать дальше"><p>Мои дорогие, я&nbsp;и&nbsp;сама много лет училась заботиться о&nbsp;себе. 15&nbsp;лет назад в&nbsp;ответ на&nbsp;задание моего психотерапевта: «Выдели 5&nbsp;минут в&nbsp;день для себя!», – я&nbsp;расплакалась: «Это невозможно!». Сегодня&nbsp;же в&nbsp;каждом дне моей жизни есть час домашнего санатория.</p>
-<p>Клуба для каждой у&nbsp;нас не&nbsp;было, и&nbsp;я&nbsp;приняла решение его создать. Никто не&nbsp;будет ругать вас за&nbsp;пропущенный день, просто возвращайтесь и&nbsp;сделайте практику сегодня. Я&nbsp;вижу это у&nbsp;своих учениц: стоит начать, и&nbsp;через пару недель многие говорят мне: «Как&nbsp;же мне хорошо в&nbsp;моём теле!»</p></div>
+<p class="lid"><b>Все практики для клуба записывает сама.</b></p>
+<p class="lid">К&nbsp;началу и&nbsp;к&nbsp;итогу каждой недели присылает короткое <b>голосовое</b>, а&nbsp;раз в&nbsp;месяц выходит к&nbsp;клубу <b>в&nbsp;эфир</b>.</p>
+<div class="pl"><h3>Почему я&nbsp;создала этот клуб</h3>
+<p>Мои дорогие, <b>я&nbsp;и&nbsp;сама много лет училась заботиться о&nbsp;себе.</b></p>
+<div data-sv="Читать дальше"><p>15&nbsp;лет назад в&nbsp;ответ на&nbsp;задание моего психотерапевта: «Выдели 5&nbsp;минут в&nbsp;день для себя!», – я&nbsp;расплакалась: «Это невозможно!».</p>
+<p>Сегодня&nbsp;же в&nbsp;каждом дне моей жизни есть <b>час домашнего санатория.</b></p>
+<p>Клуба для каждой у&nbsp;нас не&nbsp;было, и&nbsp;<b>я&nbsp;приняла решение его создать.</b></p>
+<p><b>Никто не&nbsp;будет ругать вас за&nbsp;пропущенный день</b>, просто возвращайтесь и&nbsp;сделайте практику сегодня.</p>
+<p>Я&nbsp;вижу это у&nbsp;своих учениц: стоит начать, и&nbsp;через пару недель многие говорят мне: <b>«Как&nbsp;же мне хорошо в&nbsp;моём теле!»</b></p></div></div>
 <ul class="cifry"><li><b>25&nbsp;лет</b>клинической практики</li><li><b>25&nbsp;000+</b>пациентов</li><li><b>12&nbsp;000+</b>учеников</li></ul>
-<p class="melk">Кандидат медицинских наук, врач акушер-гинеколог, остеопат, врач традиционной китайской медицины, врач спортивной медицины, клинический психолог. Мама четверых детей.</p></div></div></section>
+<p class="melk"><b>Кандидат медицинских наук</b>, врач акушер-гинеколог, остеопат, врач традиционной китайской медицины, врач спортивной медицины, клинический психолог. Мама четверых детей.</p></div></div></section>
 
-<section class="otz vstr" id="otzyvy"><div class="w"><p class="r">Отзывы</p><h2>Что пишут женщины</h2><p class="pod">Новый клуб ещё не&nbsp;открылся. Это слова участниц прежнего клуба и&nbsp;учениц курса, без правки.</p>
+<section class="otz vstr" id="otzyvy"><div class="w"><p class="r">Отзывы</p><h2>Что пишут женщины</h2><p class="pod">Новый клуб ещё не&nbsp;открылся. Это слова участниц прежнего клуба и&nbsp;учениц курса, без правки. Жирным выделили мы.</p>
 <div class="ryadok sl" tabindex="0" role="region" aria-label="Отзывы, листайте вбок">
-<blockquote><p>Доброе утро. Благодарю за этот клуб. Бесценный источник поддержки в эти не лёгкие времена Стало легче жить! Легче проживать! Появились краски! Благодарю</p><cite>Клуб «Погружение в&nbsp;своё тело», март 2022</cite></blockquote>
-<blockquote><p>…Самый главный навык, который я взяла: хоть 5 минуточек, но делаю что-то для себя и это стало моим образом жизни, благодарю Марию и всех вас за общее поле</p><cite>Курс «Исцеляющая сила женщины», 2025</cite></blockquote>
-<blockquote><p>…вчера во время дыхательной практики вообще просто уснула, и проснулась отдохнувшей и полной сил</p><cite>Клуб «Погружение в&nbsp;своё тело», октябрь 2022</cite></blockquote>
-<blockquote><p>…а сейчас думаю, что неохота мне бросать клуб и практики в компании))</p><cite>Клуб «Погружение в&nbsp;своё тело», июль 2022</cite></blockquote></div>
+<blockquote><p>Доброе утро. Благодарю за этот клуб. Бесценный источник поддержки в эти не лёгкие времена <b>Стало легче жить! Легче проживать! Появились краски!</b> Благодарю</p><cite>Клуб «Погружение в&nbsp;своё тело», март 2022</cite></blockquote>
+<blockquote><p>…Самый главный навык, который я взяла: <b>хоть 5 минуточек, но делаю что-то для себя</b> и это стало моим образом жизни, благодарю Марию и всех вас за общее поле</p><cite>Курс «Исцеляющая сила женщины», 2025</cite></blockquote>
+<blockquote><p>…вчера во время дыхательной практики вообще просто уснула, и <b>проснулась отдохнувшей и полной сил</b></p><cite>Клуб «Погружение в&nbsp;своё тело», октябрь 2022</cite></blockquote>
+<blockquote><p>…а сейчас думаю, что <b>неохота мне бросать клуб</b> и практики в компании))</p><cite>Клуб «Погружение в&nbsp;своё тело», июль 2022</cite></blockquote></div>
 <h3 class="zhv">Живые встречи</h3>
 <div class="ryadok" tabindex="0" role="region" aria-label="Живые встречи, листайте вбок">
 <figure><div class="ram"><img src="f/irk1.6745e7.webp" alt="Мария Владимировна и участница на встрече в Иркутске" width="620" height="827" loading="lazy"></div><figcaption>Иркутск, весна 2025</figcaption></figure>
@@ -445,8 +480,8 @@ document.getElementById('u7pk').addEventListener('click',function(e){if(!e.targe
 <figure><div class="ram"><img src="f/irk2.db70c7.webp" alt="Практика в парах в Иркутске" width="620" height="827" loading="lazy"></div><figcaption>Иркутск, практика в&nbsp;парах</figcaption></figure></div></div></section>
 
 <section class="otl"><div class="w"><h2>Чем клуб отличается от&nbsp;большой программы</h2>
-<div class="srav"><div class="kl"><h3>Клуб «7&nbsp;утра»</h3><p>Полезные привычки, 15&nbsp;минут в&nbsp;день и&nbsp;единомышленницы рядом. Первое знакомство со&nbsp;своим телом.</p></div>
-<div><h3>Большая программа</h3><p>Три месяца глубокой работы и&nbsp;система навыков на&nbsp;пяти уровнях здоровья.</p></div></div></div></section>
+<div class="srav"><div class="kl"><h3>Клуб «7&nbsp;утра»</h3><p><b>Полезные привычки</b>, 15&nbsp;минут в&nbsp;день и&nbsp;единомышленницы рядом.</p><p>Первое знакомство со&nbsp;своим телом.</p></div>
+<div><h3>Большая программа</h3><p><b>Три месяца глубокой работы</b> и&nbsp;система навыков на&nbsp;пяти уровнях здоровья.</p></div></div></div></section>
 
 <section class="zap" id="vhod"><div class="w dva"><div><p class="r">Тарифы</p><h2>Что хочется сейчас?</h2>
 <fieldset class="tar"><legend>Цена указана за&nbsp;весь срок.</legend>
@@ -455,8 +490,10 @@ document.getElementById('u7pk').addEventListener('click',function(e){if(!e.targe
 <label class="gl"><input type="radio" name="u7t" value="Полгода, 12&nbsp;560&nbsp;₽" checked><span><i>Рекомендуем</i><b>Сделать привычкой</b><small>Полгода<br>выгода 5&nbsp;380&nbsp;₽</small></span><span class="c"><b>12&nbsp;560&nbsp;₽</b><small><s>17&nbsp;940&nbsp;₽</s><br>69&nbsp;₽ в&nbsp;день</small></span></label>
 <label><input type="radio" name="u7t" value="Год, 23&nbsp;320&nbsp;₽"><span><b>Жить в&nbsp;ритме</b><small>Год<br>выгода 12&nbsp;560&nbsp;₽</small></span><span class="c"><b>23&nbsp;320&nbsp;₽</b><small><s>35&nbsp;880&nbsp;₽</s><br>64&nbsp;₽ в&nbsp;день</small></span></label>
 </fieldset>
-<ul class="spis usl"><li>Практики открываются 2&nbsp;января, и&nbsp;срок считается с&nbsp;этого дня, даже если оплатили раньше</li><li>Письмо за&nbsp;день до&nbsp;списания</li><li>Отмена в&nbsp;один шаг, можно поставить паузу</li></ul>
-<div data-sv="Что входит в&nbsp;каждый тариф"><p class="melk vkl">Практики, бот, чат, наставницы и&nbsp;эфиры есть в&nbsp;каждом тарифе. Со&nbsp;второго месяца откроются ещё два курса по&nbsp;9&nbsp;практик. Зачёркнуто, сколько вышло&nbsp;бы при оплате помесячно.</p>
+<ul class="spis usl pl"><li><b>Практики открываются 2&nbsp;января</b>, и&nbsp;срок считается с&nbsp;этого дня, даже если оплатили раньше</li><li><b>Письмо</b> за&nbsp;день до&nbsp;списания</li><li><b>Отмена в&nbsp;один шаг</b>, можно поставить паузу</li></ul>
+<div data-sv="Что входит в&nbsp;каждый тариф"><p class="melk vkl"><b>Практики, бот, чат, наставницы и&nbsp;эфиры</b> есть в&nbsp;каждом тарифе.</p>
+<p class="melk">Со&nbsp;второго месяца откроются <b>ещё два курса</b> по&nbsp;9&nbsp;практик.</p>
+<p class="melk">Зачёркнуто, сколько вышло&nbsp;бы при оплате помесячно.</p>
 <p class="melk">Клуб не&nbsp;оказывает медицинских услуг и&nbsp;не&nbsp;заменяет консультацию врача. Острая боль или диагноз – сначала к&nbsp;своему врачу.</p></div></div>
 <div class="forma"><h3>Запись в&nbsp;клуб</h3><p class="sum" id="u7sum" aria-live="polite">Полгода, 12&nbsp;560&nbsp;₽</p><div class="fz" data-sv="Перейти к&nbsp;записи"><style>.u7 .mk fieldset{border:0;margin:0 0 18px;padding:0}.u7 .mk legend,.u7 .mk label.p{display:block;font-weight:600;margin-bottom:8px;padding:0}.u7 .mk .v{display:flex;align-items:center;gap:12px;min-height:48px;padding:8px 14px;margin-bottom:6px;border-radius:12px;background:#FBF5EA;cursor:pointer}.u7 .mk input[type=radio]{width:20px;height:20px;margin:0;accent-color:#18362C}.u7 .mk input.t{width:100%;min-height:52px;margin-bottom:14px;padding:10px 14px;border:1.5px solid #CDBFA6;border-radius:12px;background:#fff;color:inherit;font:inherit}.u7 .mk .kn{width:100%}.u7 .mk .pr{margin-top:12px;padding:12px 14px;border-radius:12px;background:var(--siy);font-size:16px}</style>
 <form class="mk" onsubmit="this.querySelector('.pr').textContent='Это тестовая страница: заявка никуда не ушла.';return false">
@@ -469,12 +506,12 @@ document.getElementById('u7pk').addEventListener('click',function(e){if(!e.targe
 </div></div></div></section>
 
 <section class="vop" id="voprosy"><div class="w dva"><h2>Что спрашивают чаще всего</h2><div class="ob">
-<details><summary>Когда начнётся клуб?</summary><p>Практики откроются 2&nbsp;января. <span data-do="2026-12-25T14:00:00+03:00">25&nbsp;декабря в&nbsp;12:00 по&nbsp;Москве Мария Владимировна откроет клуб на&nbsp;онлайн-встрече. </span>Срок считается со&nbsp;2&nbsp;января, а&nbsp;не&nbsp;со&nbsp;дня оплаты.</p></details>
-<details><summary>Сколько стоит и&nbsp;как отменить?</summary><p>Месяц 2&nbsp;990&nbsp;₽, три месяца 7&nbsp;620&nbsp;₽, полгода 12&nbsp;560&nbsp;₽, год 23&nbsp;320&nbsp;₽. За&nbsp;день до&nbsp;списания придёт письмо. Отменить подписку или поставить паузу можно в&nbsp;один шаг.</p></details>
-<details><summary>Нужно вставать в&nbsp;7&nbsp;утра?</summary><p>Нет. Утренняя практика ждёт вас тогда, когда вы проснулись.</p></details>
-<details><summary>Хватит&nbsp;ли мне времени?</summary><p>Можно сделать одну практику в&nbsp;день. Раз ходите на&nbsp;работу, значит, можете найти 10&nbsp;минут на&nbsp;заботу о&nbsp;своём теле, так говорит Мария Владимировна.</p></details>
-<details><summary>А&nbsp;если я&nbsp;пропаду на&nbsp;несколько дней?</summary><p>Вы продолжаете с&nbsp;того дня, с&nbsp;которого готовы вернуться. Каждая неделя для всех начинается заново, а&nbsp;бот и&nbsp;чат клуба не&nbsp;дадут потеряться.</p></details>
-<details><summary>У&nbsp;меня диагноз. Мне можно?</summary><p>Сначала спросите своего врача. У&nbsp;каждой практики до&nbsp;видео написано, кому её нельзя или с&nbsp;осторожностью.</p></details>
+<details><summary>Когда начнётся клуб?</summary><p>Практики откроются <b>2&nbsp;января</b>. <span data-do="2026-12-25T14:00:00+03:00">25&nbsp;декабря в&nbsp;12:00 по&nbsp;Москве Мария Владимировна откроет клуб на&nbsp;онлайн-встрече. </span>Срок считается со&nbsp;2&nbsp;января, а&nbsp;не&nbsp;со&nbsp;дня оплаты.</p></details>
+<details><summary>Сколько стоит и&nbsp;как отменить?</summary><p>Месяц 2&nbsp;990&nbsp;₽, три месяца 7&nbsp;620&nbsp;₽, полгода 12&nbsp;560&nbsp;₽, год 23&nbsp;320&nbsp;₽.</p><p>За&nbsp;день до&nbsp;списания придёт письмо. Отменить подписку или поставить паузу можно <b>в&nbsp;один шаг</b>.</p></details>
+<details><summary>Нужно вставать в&nbsp;7&nbsp;утра?</summary><p><b>Нет.</b> Утренняя практика ждёт вас тогда, когда вы проснулись.</p></details>
+<details><summary>Хватит&nbsp;ли мне времени?</summary><p><b>Можно сделать одну практику в&nbsp;день.</b></p><p>Раз ходите на&nbsp;работу, значит, можете найти 10&nbsp;минут на&nbsp;заботу о&nbsp;своём теле, так говорит Мария Владимировна.</p></details>
+<details><summary>А&nbsp;если я&nbsp;пропаду на&nbsp;несколько дней?</summary><p><b>Вы продолжаете с&nbsp;того дня, с&nbsp;которого готовы вернуться.</b></p><p>Каждая неделя для всех начинается заново, а&nbsp;бот и&nbsp;чат клуба не&nbsp;дадут потеряться.</p></details>
+<details><summary>У&nbsp;меня диагноз. Мне можно?</summary><p><b>Сначала спросите своего врача.</b></p><p>У&nbsp;каждой практики до&nbsp;видео написано, кому её нельзя или с&nbsp;осторожностью.</p></details>
 <details class="esh"><summary>Ещё 6&nbsp;вопросов</summary>
 <details><summary>А&nbsp;если я&nbsp;ничего не&nbsp;почувствую?</summary><p>Так бывает. Сегодня ничего – это нормально. Оставьте день пустым и&nbsp;спросите наставницу, удобно&nbsp;ли вы делаете практику.</p></details>
 <details><summary>Много&nbsp;ли будет материалов?</summary><p>Каждый день у&nbsp;вас одна понятная практика на&nbsp;сегодня, остальное открывается, когда захотите.</p></details>
@@ -486,7 +523,7 @@ document.getElementById('u7pk').addEventListener('click',function(e){if(!e.targe
 </div></div></section>
 
 <section class="fin"><div class="dva" style="max-width:1160px;margin:0 auto"><figure class="foto"><img src="f/final.3834f0.webp" alt="Мария Владимировна танцует босиком на траве" width="820" height="785" loading="lazy"></figure>
-<div class="w tx"><h2>Тело всегда откликается на&nbsp;внимание</h2><p class="lid">«Даже если вы возьмёте только пару практик и&nbsp;начнёте делать их регулярно, вы уже почувствуете изменения. Я&nbsp;протягиваю вам свою руку. В&nbsp;добрый путь, мои дорогие!»</p><a class="kn" href="#vhod">Хочу такое утро</a></div></div></section>
+<div class="w tx"><h2>Тело всегда откликается на&nbsp;внимание</h2><div class="pl"><p>«Даже если вы возьмёте только пару практик и&nbsp;начнёте делать их регулярно, <b>вы уже почувствуете изменения.</b></p><p>Я&nbsp;протягиваю вам свою руку. В&nbsp;добрый путь, мои дорогие!»</p></div><a class="kn" href="#vhod">Хочу такое утро</a></div></div></section>
 </main>
 <footer><div class="w"><p>Женский клуб здоровья «7&nbsp;утра» кандидата медицинских наук Марии Владимировны&nbsp;К.</p><p>Клуб не&nbsp;оказывает медицинских услуг и&nbsp;не&nbsp;заменяет консультацию врача.</p></div></footer>
 <div class="pol" id="u7pol"><span><b>2&nbsp;990&nbsp;₽</b>в&nbsp;месяц, со&nbsp;2&nbsp;января</span><a class="kn" href="#vhod">Хочу в&nbsp;клуб</a></div>
